@@ -26,7 +26,7 @@ DATASET_FREEZE = Path("datasets/v2/build_manifest_v2.json")
 
 HELDOUT_OUTPUT = Path("results/v2/rq3_heldout_v2.jsonl")
 
-DEVELOPMENT_HASH = "<DEV_HASH>"
+DEVELOPMENT_HASH = "3c5d893a8188a5076034489de06ffefc4f1fcae060b19550a13f91a61f125541"
 
 
 def main():
@@ -62,7 +62,7 @@ def main():
 
     correct = sum(a == b for a, b in zip(expected, predicted))
 
-    assert correct == int("<DEV_CORRECT>")
+    assert correct == int("88")
 
     report = classification_report(
         expected,

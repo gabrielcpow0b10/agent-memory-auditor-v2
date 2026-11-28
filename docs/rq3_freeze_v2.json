@@ -1,0 +1,139 @@
+{
+  "version": "rq3-freeze-v2",
+  "research_question": "RQ3",
+  "status": "frozen_before_llm_heldout_inference",
+  "model_identity": {
+    "model": "qwen3:8b-q4_K_M",
+    "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "ollama_version": "0.40.16"
+  },
+  "quantization": "Q4_K_M",
+  "hardware": "Apple M4, 16 GB RAM",
+  "observed_processor": "100% GPU",
+  "prompt_sha256": "bb9c92902cc6df4a752886b40565cd3e94fa19a5dd8aac3e31250a9668fbc3fd",
+  "prompt_selection": {
+    "split": "development",
+    "initial_prompt_retained": true,
+    "additional_prompt_iterations": 0
+  },
+  "options": {
+    "temperature": 0.0,
+    "seed": 4304,
+    "num_ctx": 2048,
+    "num_predict": 64
+  },
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "label": {
+        "type": "string",
+        "enum": [
+          "consistent",
+          "new",
+          "updated",
+          "contradictory"
+        ]
+      }
+    },
+    "required": [
+      "label"
+    ],
+    "additionalProperties": false
+  },
+  "thinking": false,
+  "stream": false,
+  "keep_alive": "15m",
+  "label_order": [
+    "consistent",
+    "new",
+    "updated",
+    "contradictory"
+  ],
+  "development": {
+    "total": 100,
+    "correct": 88,
+    "accuracy": 0.88,
+    "macro_f1": 0.8801968326955045,
+    "invalid_responses": 0,
+    "classification_report": {
+      "consistent": {
+        "precision": 1.0,
+        "recall": 0.84,
+        "f1-score": 0.9130434782608695,
+        "support": 25.0
+      },
+      "new": {
+        "precision": 0.8888888888888888,
+        "recall": 0.96,
+        "f1-score": 0.9230769230769231,
+        "support": 25.0
+      },
+      "updated": {
+        "precision": 0.7352941176470589,
+        "recall": 1.0,
+        "f1-score": 0.847457627118644,
+        "support": 25.0
+      },
+      "contradictory": {
+        "precision": 1.0,
+        "recall": 0.72,
+        "f1-score": 0.8372093023255814,
+        "support": 25.0
+      },
+      "accuracy": 0.88,
+      "macro avg": {
+        "precision": 0.9060457516339869,
+        "recall": 0.8799999999999999,
+        "f1-score": 0.8801968326955045,
+        "support": 100.0
+      },
+      "weighted avg": {
+        "precision": 0.9060457516339869,
+        "recall": 0.88,
+        "f1-score": 0.8801968326955045,
+        "support": 100.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        21,
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        24,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        25,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        18
+      ]
+    ],
+    "mean_latency_ms": 986.2861,
+    "median_latency_ms": 1020.2094999999999
+  },
+  "planned_heldout_pairs": 200,
+  "llm_heldout_inference_executed": false,
+  "nlp_heldout_results_already_available": false,
+  "invalid_responses_count_as_errors": true,
+  "file_sha256": {
+    "datasets/v2/development_v2.csv": "bc3ca33f93a3a3e4b3c5bcbfdd98a5b7665c13231cc4a21e3e4e6ee22ff44d44",
+    "configs/rq3_prompt_v0_1.txt": "bb9c92902cc6df4a752886b40565cd3e94fa19a5dd8aac3e31250a9668fbc3fd",
+    "results/v2/rq3_development_v2.jsonl": "3c5d893a8188a5076034489de06ffefc4f1fcae060b19550a13f91a61f125541",
+    "scripts/evaluate_rq3.py": "4bfe6c0278e0ac55e156a699369890428df05a1e66ef1dc91f45bb83ad3f1e97",
+    "docs/annotation_guide.md": "b685056fdc362cdcfb45da5269c97d78bc793568fe75009f1ddda5ee9297ff32",
+    "datasets/v2/heldout_inputs_v2.csv": "4f2ed3c8be4a600a331a75306a14d2d2bd26a4518b7ed6495dde7c195fc66948",
+    "datasets/v2/build_manifest_v2.json": "92b38061432f1e808d769569db04f9547c484a0ea10bb95b77e80ac2b2c40e57"
+  }
+}

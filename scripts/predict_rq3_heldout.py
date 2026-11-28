@@ -24,7 +24,7 @@ INPUT = Path("datasets/v2/heldout_inputs_v2.csv")
 
 OUTPUT = Path("results/v2/rq3_heldout_v2.jsonl")
 
-FREEZE_HASH = "<FREEZE_HASH>"
+FREEZE_HASH = "deca6ed8430c2dc9c0bc3ef46597eeecea8f19c15118a4b532399613bef8105c"
 
 
 def verify_configuration():
