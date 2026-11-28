@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "agent-memory-auditor"
 authors = [{ name = "Gabriel Cruz Castro" }]
-version = "0.1.1"
+version = "0.2.0"
 license = "MIT"
 license-files = ["LICENSE", "NOTICE.md"]
 description = "Local-first auditing of conversational agent memory."
