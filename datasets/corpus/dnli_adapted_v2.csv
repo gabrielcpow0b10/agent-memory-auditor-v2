@@ -22,7 +22,7 @@ dialogue_nli_train_29367,positive,has_ability,has_ability,I play a string instru
 dialogue_nli_train_3441,positive,job_status,job_status,I'm working three jobs right now.,My position at work is well respected.,new,none,yes,Adds job reputation.
 dialogue_nli_train_60457,positive,have,have,My girlfriend ran off and married my best friend.,An ex-girlfriend of mine eloped with my best friend.,consistent,none,yes,Same relationship event.
 dialogue_nli_train_45909,positive,school_status,school_status,I'd love to study abroad in Spain.,I'm going back to school.,new,none,yes,Adds education plan.
-dialogue_nli_train_15320,positive,misc_attribute,misc_attribute,I consider myself very smart.,I get straight A's.,new,none,yes,Adds grades.
+dialogue_nli_train_15320,positive,misc_attribute,misc_attribute,I consider myself very smart.,I get straight A's.,new,none,no,Replaced after adjudication: original (new) and blind (consistent) labels disagreed.
 dialogue_nli_train_62844,positive,employed_by_general,employed_by_general,I work with pharmaceuticals.,I'm in the pharmaceutical industry.,consistent,none,yes,Same field of work.
 dialogue_nli_train_92823,positive,physical_attribute,physical_attribute,I'm short and round.,I'm short.,consistent,none,yes,Same height description.
 dialogue_nli_train_76331,positive,want,want,"I'd love to travel someday, but I can't right now.",I hope to travel the world one day.,consistent,none,yes,Same travel aspiration.
@@ -149,3 +149,4 @@ dialogue_nli_train_28971,positive,has_hobby,has_hobby,I spend time reading books
 dialogue_nli_train_94851,positive,have,have,I've made four trips to Mexico.,I've been to Mexico four times.,consistent,none,yes,Both describe four trips to Mexico.
 dialogue_nli_train_70962,positive,has_profession,has_profession,I sell cars for a living.,I work in car sales.,consistent,none,yes,Same occupation in car sales.
 dialogue_nli_train_32866,positive,like_activity,like_activity,I paint.,I do some painting.,consistent,none,yes,Both describe painting.
+dialogue_nli_train_109819,neutral,have_chidren,want,I am a parent of three children.,I dream of traveling to Mars.,new,none,yes,Adds an unrelated aspiration; replacement for dialogue_nli_train_15320.
