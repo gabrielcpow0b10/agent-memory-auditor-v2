@@ -160,7 +160,7 @@ def main():
 
     assert set(gold) == set(pred) == set(inputs)
 
-    assert all(r["policy"] == "C_consensus" for r in pred_rows)
+    assert all(r["policy"] == "D_combined" for r in pred_rows)
     assert all(r["predicted"] in LABELS for r in pred_rows)
     assert all(r["label"] in LABELS for r in gold_rows)
 
@@ -174,7 +174,7 @@ def main():
     expected = [gold[i]["label"] for i in ids]
     original = [pred[i]["predicted"] for i in ids]
 
-    policies = {"C_consensus": original}
+    policies = {"D_combined": original}
 
     for policy in ("most_recent_wins", "never_update"):
         policies[policy] = [resolve_baseline(label, policy) for label in original]
@@ -206,7 +206,7 @@ def main():
         print("Confusion matrix:", result["confusion_matrix"])
 
     assert np.isclose(
-        results["C_consensus"]["macro_f1"],
+        results["D_combined"]["macro_f1"],
         metrics["primary_evaluation"]["classification_report"]["macro avg"]["f1-score"],
     )
 

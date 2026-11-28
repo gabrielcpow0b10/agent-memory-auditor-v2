@@ -27,7 +27,7 @@ MODEL_FREEZE = Path("docs/model_revisions_v2.json")
 
 OUTPUT = Path("results/v2/heldout_predictions_v2.csv")
 
-POLICY = "C_consensus"
+POLICY = "D_combined"
 
 INPUT_FIELDS = {
     "review_id",
@@ -77,7 +77,7 @@ def verify_environment():
     assert models["selected_policy"] == POLICY
     assert policy["held_out_used_for_selection"] is False
 
-    assert POLICIES[POLICY] == (0.35, True)
+    assert POLICIES[POLICY] == (0.25, True)
     assert models["device"] == "cpu"
     assert models["local_files_only"] is True
 

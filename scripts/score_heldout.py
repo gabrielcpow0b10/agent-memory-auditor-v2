@@ -85,7 +85,7 @@ def main():
     assert len(prediction_rows) == len(predictions) == 200
     assert set(gold) == set(predictions)
 
-    assert all(row["policy"] == "C_consensus" for row in prediction_rows)
+    assert all(row["policy"] == "D_combined" for row in prediction_rows)
 
     assert all(row["predicted"] in LABELS for row in prediction_rows)
 
@@ -133,7 +133,7 @@ def main():
     assert all(value >= 0 for value in latencies)
 
     metrics = {
-        "policy": "C_consensus",
+        "policy": "D_combined",
         "label_order": LABELS,
         "primary_evaluation": primary,
         "temporal_subgroups": subgroups,

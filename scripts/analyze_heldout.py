@@ -69,7 +69,7 @@ def main():
             > 0.50
         )
 
-        if float(row["similarity"]) <= 0.35:
+        if float(row["similarity"]) <= 0.25:
             causes["retrieval_gate"] += 1
         elif not temporal and consensus:
             causes["temporal_gate"] += 1
@@ -81,11 +81,11 @@ def main():
             causes["other"] += 1
 
     retrieval_rejected_errors = sum(
-        float(pred[i]["similarity"]) <= 0.35 for i in errors
+        float(pred[i]["similarity"]) <= 0.25 for i in errors
     )
 
     diagnostics = {
-        "policy": "C_consensus",
+        "policy": "D_combined",
         "total_pairs": len(gold),
         "total_errors": len(errors),
         "error_distribution": dict(distribution),

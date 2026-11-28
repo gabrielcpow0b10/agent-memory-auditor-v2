@@ -291,7 +291,7 @@ def architecture():
     save(
         fig,
         "01_system_architecture",
-        "Frozen pair classifier: C_consensus. "
+        "Frozen pair classifier: D_combined. "
         "Similarity is a decision gate after pair scoring.",
     )
 
@@ -368,7 +368,7 @@ def temporal_policies(data):
     policies = data["policies"]
 
     keys = [
-        "C_consensus",
+        "D_combined",
         "most_recent_wins",
         "never_update",
     ]

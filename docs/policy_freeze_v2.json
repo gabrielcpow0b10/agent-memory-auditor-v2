@@ -1,0 +1,32 @@
+{
+  "name": "Agent Memory Auditor",
+  "version": "policy-freeze-v2",
+  "date": "2026-11-28",
+  "selected_policy": "D_combined",
+  "selection_rule": "Most correct development pairs; ties go to C_consensus (v0.1 policy).",
+  "development_correct_by_policy": {
+    "A_baseline": 71,
+    "B_retrieval": 72,
+    "C_consensus": 70,
+    "D_combined": 73
+  },
+  "development_correct": 73,
+  "development_total": 100,
+  "retrieval_threshold": 0.25,
+  "contradiction_threshold": 0.5,
+  "entailment_threshold": 0.5,
+  "bidirectional_contradiction_consensus": true,
+  "sentence_encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "nli_model": "cross-encoder/nli-deberta-v3-base",
+  "file_sha256": {
+    "scripts/compare_policies.py": "47c45ed03194a15fcc47fa9bdef8079b3526159f5b3295489db26ab3cac11695",
+    "src/agent_memory_auditor/nli.py": "155893d849ae14dc09d95d130c45b3a2d2afc95024e820846d5fcb2a8b8cd1fe",
+    "src/agent_memory_auditor/retrieval.py": "84ae2463fb489e481391972f503fa3d4fc390407ca0ab565696071191752866b",
+    "src/agent_memory_auditor/temporal.py": "b75bce44965aa6a7cb8f7b310df36076ff255d6369220a0463966c28bf6b1843",
+    "src/agent_memory_auditor/schemas.py": "02508f1916723690526c9b552f2708e0943d5cc1b6b589113199a20b3eb5ffa3",
+    "datasets/v2/development_v2.csv": "bc3ca33f93a3a3e4b3c5bcbfdd98a5b7665c13231cc4a21e3e4e6ee22ff44d44",
+    "results/v2/development_policies_v2.csv": "5f448a779abb10bd02d57f4e84a9b372878cf2a78056c51a1c9550c15f89d862"
+  },
+  "held_out_used_for_selection": false,
+  "status": "selected_before_independent_evaluation"
+}

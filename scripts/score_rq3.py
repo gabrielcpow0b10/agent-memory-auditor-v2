@@ -174,7 +174,7 @@ def main():
         assert parsed == row["predicted"]
         assert row["predicted"] in PREDICTION_LABELS
 
-        assert nlp[review_id]["policy"] == "C_consensus"
+        assert nlp[review_id]["policy"] == "D_combined"
         assert nlp[review_id]["predicted"] in LABELS
         assert gold[review_id]["label"] in LABELS
 
@@ -291,7 +291,7 @@ def main():
     print("=== RQ3 FINAL RESULTS ===")
 
     for name, result in (
-        ("C_consensus", pipeline),
+        ("D_combined", pipeline),
         ("Qwen3_8B", judge),
     ):
         print(f"\n{name}")
