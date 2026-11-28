@@ -20,7 +20,7 @@ DATASET = BASE / "build_manifest_v2.json"
 
 RESULT = Path("results/v2/rq3_metrics_v2.json")
 
-LLM_HASH = "<LLM_HASH>"
+LLM_HASH = "8c336f19f2c7cb3ef8b9ee7b41682b3141f858c80a503f2f6ff42195709e7b3a"
 
 NLP_HASH = "c0db1103d0302283b1d3a060cf1247458418a47770520e64446ca94118e80983"
 
