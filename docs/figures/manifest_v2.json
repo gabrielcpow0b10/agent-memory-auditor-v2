@@ -1,0 +1,38 @@
+{
+  "version": "research-figures-v2",
+  "python": "3.12.16",
+  "matplotlib": "3.11.2",
+  "numpy": "2.5.5",
+  "png_dpi": 300,
+  "figures": 8,
+  "generated_files": 16,
+  "source_sha256": {
+    "results/rq1/metrics_v0_1.json": "69ac26f1f789ea3080f75de257cc31337977f612d1343668ea93910692549ad2",
+    "results/rq1/statistics_v0_1.json": "af66e0e66a4ead596bfe94a888b637eefc9da607482f292f77b5e0974da2587f",
+    "results/v2/rq2_comparison_v2.json": "31bc4284263ca6f885fa4f9a980460657982caf1256a216810593f5631ae2bcb",
+    "results/v2/rq3_metrics_v2.json": "1b44ba3ea51d40a1a355df46a18b7edbf9dbfac7319f430fb4ea0208d525485b"
+  },
+  "architecture_source_sha256": {
+    "scripts/compare_policies.py": "47c45ed03194a15fcc47fa9bdef8079b3526159f5b3295489db26ab3cac11695",
+    "scripts/predict_heldout.py": "4ebadc90f84d6af039644640b017e5ba247acad32b1a87e794964978e647a530"
+  },
+  "generator_sha256": "539d7c7eb5b892da76557025add4f940ff03defdfde87b4cb81cb1429aad67f9",
+  "figure_sha256": {
+    "docs/figures/01_system_architecture.png": "dfb596e5d1278d06eda6b2b5526f8ef1b956b75fd4dca1df5558bb5eae1003f6",
+    "docs/figures/01_system_architecture.svg": "1c83aefbc02dac033bf0a4e891c1570273e7dcd42fb957a9ca9771a35222c456",
+    "docs/figures/02_rq1_retrieval_performance.png": "a3c7d27d262c6f3f6e2976c53c1c7269c64d6e965dcf68af8c97ca108e3982ac",
+    "docs/figures/02_rq1_retrieval_performance.svg": "c41e7f442b75ac7eb7b4b3648c44e17f182a71a1fbca77330f4bf0a21f8ebdda",
+    "docs/figures/03_rq1_scalability.png": "14fe9e6b9e63eb367b948d27a91bab107f9da8d58ddaf9c0a573950013ec624e",
+    "docs/figures/03_rq1_scalability.svg": "08a623b6d1c49f5bdf519a6246c620ba54ce1fa451dee9cb1339c84dab900a6f",
+    "docs/figures/04_rq2_temporal_policies.png": "442f7b9245169e5c22ca9cd61d5d3fd5b001d10de81455ee9441de791fd27e20",
+    "docs/figures/04_rq2_temporal_policies.svg": "5c1254d2a27b86901f01c78e828887e1f828fe08a80e8a8fc10d25e4f4011109",
+    "docs/figures/05_rq3_class_recall.png": "8a0cd2ae6c795ca023b95ead7f79ac4affd1ff46cb5d4524bfd7b958a133da2d",
+    "docs/figures/05_rq3_class_recall.svg": "23c39f3843530e23c703acb59d66e41de6aa3b2786d8e8570d3d7c75d14b451d",
+    "docs/figures/06_rq3_confusion_matrices.png": "b1c2dc9dedb759d3012485a5e2132d4f789d02bf2a8883a64dd359b209084d3a",
+    "docs/figures/06_rq3_confusion_matrices.svg": "d14cae4c871f14fa405992b8986b774f2018e47d97cbd750c37035843570d6d7",
+    "docs/figures/07_accuracy_latency_tradeoff.png": "a774527ae5d9554e0320e59c7c31e8418880081dafc0354b60fd76304396e124",
+    "docs/figures/07_accuracy_latency_tradeoff.svg": "76cef9f657469e5ad6e4615fb338a6e8f47cd74674fad747704bddc35592f56d",
+    "docs/figures/08_statistical_confidence_intervals.png": "f0abb754d3824172a68cddebc87be94d6a1bb26dd043dba9c20c287c112ae1a1",
+    "docs/figures/08_statistical_confidence_intervals.svg": "c46d7d39cfc58d1034c1df53fe56236ac47c960468aeeacf5108f4f486048f13"
+  }
+}
