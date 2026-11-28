@@ -1,0 +1,659 @@
+Agent Memory Auditor v2 - hand-written pairs (Gabriel Cruz Castro)
+
+=== CONSISTENT ===
+
+B3C001
+Old memory: I put the shopping cart back even if it's raining.
+New memory: Rain or shine, I return the cart when I'm done shopping.
+Marker: none
+
+B3C002
+Old memory: I'm five foot six, so I usually have to shorten the trousers I buy.
+New memory: At 5 feet 6 inches tall, I normally need to have my trousers hemmed.
+Marker: none
+
+B3C003
+Old memory: I keep a little cash in the glove compartment for tolls.
+New memory: There's some toll money stashed in my car's glove box.
+Marker: none
+
+B3C004
+Old memory: I have two brothers, both older than me. When we were growing up, I was the youngest boy in the house.
+New memory: Both of my brothers are older than I am.
+Marker: none
+
+B3C005
+Old memory: I eat the crust first when I have a slice of pizza.
+New memory: I start a slice of pizza from the crust end.
+Marker: none
+
+B3C006
+Old memory: I prefer a booth to a table in a restaurant.
+New memory: If the restaurant has both, I'd rather sit in a booth.
+Marker: none
+
+B3C007
+Old memory: My twin brother and I are both about six feet tall.
+New memory: My twin and I are roughly the same height, around six feet.
+Marker: none
+
+B3C008
+Old memory: I adopted my cat from a shelter in 2021.
+New memory: My cat came home with me from an animal shelter when I adopted her in 2021.
+Marker: none
+
+B3C009
+Old memory: I like the smell of rain on hot pavement.
+New memory: That smell when it rains on a hot sidewalk is one I really enjoy.
+Marker: none
+
+B3C010
+Old memory: I quit drinking soda in college and haven't had any since.
+New memory: I quit soda while I was in college, and I still don't drink it.
+Marker: none
+
+B3C011
+Old memory: I use a timer when I make boiled eggs.
+New memory: Whenever I boil eggs, I time them.
+Marker: none
+
+B3C012
+Old memory: I normally let the other person choose the movie.
+New memory: When we watch a movie together, I usually leave the choice to them.
+Marker: none
+
+B3C013
+Old memory: I no longer have a landline at home.
+New memory: There's no longer a fixed telephone line in my house.
+Marker: none
+
+B3C014
+Old memory: I keep the volume low when I'm playing games at night.
+New memory: At night I play video games with the sound turned down.
+Marker: none
+
+B3C015
+Old memory: I buy my jeans a little long and roll them up.
+New memory: I get jeans with extra length so I can cuff the bottoms.
+Marker: none
+
+B3C016
+Old memory: I always save the ticket stub from a movie I see in person.
+New memory: I hang on to every ticket stub from my trips to the cinema.
+Marker: none
+
+B3C017
+Old memory: My younger brother lives in the same apartment building as me, but we have separate apartments and share the laundry room in the basement.
+New memory: My little brother and I live in different apartments in the same building, with a shared basement laundry room.
+Marker: none
+
+B3C018
+Old memory: I use the same pen until it runs out of ink.
+New memory: I don't move on to another pen until the one I'm using is empty.
+Marker: none
+
+B3C019
+Old memory: I keep the bedroom window slightly open at night.
+New memory: I sleep with my bedroom window cracked open.
+Marker: none
+
+B3C020
+Old memory: I prefer pears when they're still a bit firm.
+New memory: I like my pears before they get completely soft.
+Marker: none
+
+B3C021
+Old memory: I'm 5 feet 10 inches tall, and my brother is about two inches shorter than I am.
+New memory: My brother is around 5 foot 8, while I'm five foot ten.
+Marker: none
+
+B3C022
+Old memory: I get the plain version of yogurt and add fruit myself.
+New memory: I buy unflavored yogurt and mix my own fruit into it.
+Marker: none
+
+B3C023
+Old memory: I always test a marker on scrap paper before using it.
+New memory: Before I use a marker, I try it on a spare piece of paper.
+Marker: none
+
+B3C024
+Old memory: I can't follow a conversation when several people talk at once.
+New memory: I lose track of what's being said if too many people speak at the same time.
+Marker: none
+
+B3C025
+Old memory: I keep the good dishes for when guests come over.
+New memory: The nicer dishes are reserved for company at my place.
+Marker: none
+
+B3C026
+Old memory: I send handwritten thank-you cards after receiving gifts.
+New memory: When someone gives me a present, I thank them with a card I write by hand.
+Marker: none
+
+B3C027
+Old memory: I'm happier sitting near the aisle at a concert.
+New memory: My preferred concert seat is one close to the aisle.
+Marker: none
+
+B3C028
+Old memory: I work from a small desk in my bedroom now, not from the kitchen table.
+New memory: My workspace is now a little desk in my bedroom, rather than the kitchen table.
+Marker: none
+
+B3C029
+Old memory: I buy bread from the bakery rather than the supermarket.
+New memory: I prefer getting my bread at a bakery instead of a grocery store.
+Marker: none
+
+B3C030
+Old memory: I put a bookmark in my book rather than folding the page.
+New memory: I mark where I stopped reading with a bookmark, not a folded corner.
+Marker: none
+
+B3C031
+Old memory: I always remove my watch before washing dishes.
+New memory: My watch comes off whenever I do the dishes.
+Marker: none
+
+B3C032
+Old memory: I prefer phone cases without a flap over the screen.
+New memory: I like cases that leave the front of my phone uncovered.
+Marker: none
+
+B3C033
+Old memory: I like keeping my weekends free of commitments.
+New memory: I'd rather not have anything scheduled on Saturdays or Sundays.
+Marker: none
+
+=== NEW ===
+
+B3N001
+Old memory: My landlord lets me paint the walls.
+New memory: My landlord also said I could put up shelves if I patch the holes later.
+Marker: none
+
+B3N002
+Old memory: My brother is six foot two.
+New memory: My brother makes his own birthday cards, even for relatives he rarely sees.
+Marker: none
+
+B3N003
+Old memory: I signed up to help with the neighborhood swap meet.
+New memory: I've offered to bring a folding table from home.
+Marker: none
+
+B3N004
+Old memory: I'm five foot one, and my sister is a couple of inches taller than me.
+New memory: My sister and I both learned to sew from our grandmother, who let us practice with scraps from her fabric basket.
+Marker: none
+
+B3N005
+Old memory: I'm learning how to make espresso.
+New memory: My favorite cup was a souvenir from a trip to Lisbon.
+Marker: none
+
+B3N006
+Old memory: The living room gets direct sun in the afternoon.
+New memory: I'm thinking about buying a washable rug for it.
+Marker: none
+
+B3N007
+Old memory: I have three brothers, and the youngest is still at school.
+New memory: My oldest brother makes a huge pot of chili whenever the family gets together.
+Marker: none
+
+B3N008
+Old memory: I take my breaks outside whenever the weather is nice.
+New memory: The cafeteria no longer serves lunch, and I sometimes eat on the bench behind our building.
+Marker: none
+
+B3N009
+Old memory: I keep a little toolbox in my car.
+New memory: I carry an extra pair of sunglasses in there as well.
+Marker: none
+
+B3N011
+Old memory: I have a membership at the botanical garden.
+New memory: My membership lets me bring a guest on certain days.
+Marker: none
+
+B3N012
+Old memory: I enjoy making playlists for long drives.
+New memory: I named my current playlist Road Snacks.
+Marker: none
+
+B3N013
+Old memory: My building has a shared rooftop terrace.
+New memory: There's a small community herb garden up there.
+Marker: none
+
+B3N014
+Old memory: I'm helping my sister plan her housewarming.
+New memory: My brother adopted a rescue rabbit last month, and he's bringing some pictures of it to show everyone at the party.
+Marker: none
+
+B3N015
+Old memory: I have a folding table in my kitchen.
+New memory: I use a magnetic strip to hold the kitchen knives.
+Marker: none
+
+B3N016
+Old memory: My favorite restaurant has outdoor seating.
+New memory: The owner remembers what I usually order.
+Marker: none
+
+B3N017
+Old memory: I volunteer at a neighborhood repair cafe.
+New memory: I'm planning to learn how to mend torn zippers there.
+Marker: none
+
+B3N018
+Old memory: My son is learning fractions.
+New memory: My son has two brothers, and the three of them share a box of wooden blocks that they use to build little houses and bridges.
+Marker: none
+
+B3N019
+Old memory: I leave some birdseed on the back step.
+New memory: A squirrel has figured out where I keep the bag of seed.
+Marker: none
+
+B3N020
+Old memory: I'm taking an evening class in creative writing.
+New memory: I quit my weekend job at the garden center before I signed up for the class.
+Marker: none
+
+B3N021
+Old memory: I have a raincoat that folds into its own pocket.
+New memory: I keep a pack of tissues in my coat pocket.
+Marker: none
+
+B3N022
+Old memory: My friend and I play trivia together.
+New memory: We're both terrible at the celebrity questions.
+Marker: none
+
+B3N023
+Old memory: I use a whiteboard for my weekly chores.
+New memory: I keep the markers in a little basket under it.
+Marker: none
+
+B3N024
+Old memory: I prefer to order soup when I eat at that cafe.
+New memory: They bake their own rolls there.
+Marker: none
+
+B3N025
+Old memory: My brother has a vegetable patch.
+New memory: My brother is about six feet tall and built the trellis himself so he wouldn't have to stoop while picking beans.
+Marker: none
+
+B3N026
+Old memory: I take my dog to the same groomer every month.
+New memory: The groomer sends me a photo after each appointment.
+Marker: none
+
+B3N027
+Old memory: I have a cookbook written by a local chef.
+New memory: My neighbor lent me a baking book from the same author.
+Marker: none
+
+B3N028
+Old memory: My favorite hiking trail goes past a waterfall.
+New memory: There's a picnic area near the trail entrance.
+Marker: none
+
+B3N029
+Old memory: I have a small collection of enamel pins.
+New memory: I bought a corkboard to display them.
+Marker: none
+
+B3N030
+Old memory: I started a puzzle with my partner last weekend.
+New memory: We're doing it on the coffee table.
+Marker: none
+
+B3N031
+Old memory: I work in the children's section of a bookstore.
+New memory: My manager is organizing a reading event now, and she asked me to make a sign for the front window.
+Marker: none
+
+B3N032
+Old memory: My uncle makes his own hot sauce.
+New memory: My uncle gave me a few empty bottles to refill at his place.
+Marker: none
+
+B3N033
+Old memory: I signed up for a bicycle safety workshop.
+New memory: The organizers are lending helmets to participants.
+Marker: none
+
+=== UPDATED ===
+
+B3U001
+Old memory: I keep the sugar in a glass container on the counter.
+New memory: I moved the sugar into a sealed tin in the pantry because of the ants.
+Marker: explicit
+
+B3U002
+Old memory: I ask for paper receipts.
+New memory: I only get email receipts now.
+Marker: explicit
+
+B3U003
+Old memory: The cat has been using a collar with a bell.
+New memory: I've taken the bell off her collar; it was bothering her.
+Marker: implicit
+
+B3U004
+Old memory: My emergency contact is my cousin.
+New memory: I changed it to my partner.
+Marker: explicit
+
+B3U005
+Old memory: I have a basic lock on my suitcase.
+New memory: My suitcase has a combination lock now.
+Marker: explicit
+
+B3U006
+Old memory: I'm five foot four.
+New memory: I've grown to five foot seven.
+Marker: implicit
+
+B3U007
+Old memory: My usual route to the park is through the alley.
+New memory: The alley is blocked off, so I go around the block instead these days.
+Marker: explicit
+
+B3U008
+Old memory: I've been keeping my hair its natural brown color.
+New memory: I dyed my hair copper and decided to keep it that way.
+Marker: implicit
+
+B3U009
+Old memory: I have the newspaper delivered.
+New memory: I no longer get it delivered.
+Marker: explicit
+
+B3U010
+Old memory: I normally get the large bags of rice from the warehouse store.
+New memory: I've switched to buying smaller bags at the corner shop since I moved.
+Marker: explicit
+
+B3U011
+Old memory: My twelve-year-old brother is four foot ten.
+New memory: He's grown to five foot three.
+Marker: implicit
+
+B3U012
+Old memory: I have my account set up to require a text message when I log in.
+New memory: I no longer use text messages to verify logins; I use an authenticator app.
+Marker: explicit
+
+B3U013
+Old memory: I have one brother.
+New memory: My parents adopted another boy, so I have two brothers.
+Marker: implicit
+
+B3U014
+Old memory: I give my daughter ten dollars a week.
+New memory: I raised it to fifteen.
+Marker: implicit
+
+B3U015
+Old memory: I have an old gas grill on the patio.
+New memory: I installed an electric grill in the gas grill's spot on the patio.
+Marker: implicit
+
+B3U016
+Old memory: I keep my spare change in an old mug.
+New memory: I emptied the mug and started using a coin jar instead.
+Marker: explicit
+
+B3U017
+Old memory: My son is still in the small car seat.
+New memory: He outgrew that seat, so we've moved him to a booster.
+Marker: explicit
+
+B3U018
+Old memory: My son is the same height as me, at five foot eight.
+New memory: He's grown another three inches and is taller than me now.
+Marker: explicit
+
+B3U019
+Old memory: I normally leave my wallet in my coat.
+New memory: I've started carrying it in my bag instead, after nearly losing it.
+Marker: explicit
+
+B3U020
+Old memory: The landlord collects our rent by check.
+New memory: We pay our rent by bank transfer now instead of by check.
+Marker: explicit
+
+B3U021
+Old memory: I have two brothers.
+New memory: My dad and stepmom had a baby boy. That makes three brothers.
+Marker: implicit
+
+B3U022
+Old memory: There's a paper label with my name in my mailbox's name slot.
+New memory: The building manager fitted an engraved nameplate in that slot.
+Marker: implicit
+
+B3U023
+Old memory: I wear contacts every day.
+New memory: I quit wearing contacts; I use glasses now.
+Marker: explicit
+
+B3U024
+Old memory: The main light in my living room has a warm yellow bulb.
+New memory: I installed a daylight bulb in the main living room light.
+Marker: implicit
+
+B3U025
+Old memory: I'm the one who buys the groceries for the household.
+New memory: My partner has taken over the grocery shopping since I changed jobs.
+Marker: explicit
+
+B3U026
+Old memory: I've been getting my hair cut at the place near the mall.
+New memory: I switched to the barber across from the post office after my last haircut there.
+Marker: explicit
+
+B3U027
+Old memory: My locker is number 24.
+New memory: They reassigned me to 18.
+Marker: implicit
+
+B3U028
+Old memory: Our family group chat is on WhatsApp.
+New memory: Everyone moved the family chat to Signal in August.
+Marker: explicit
+
+B3U029
+Old memory: The only place I keep my important receipts is a drawer in the hall.
+New memory: I started filing every important receipt in a folder in my filing cabinet.
+Marker: implicit
+
+B3U030
+Old memory: My daughter is 4 feet 9 inches tall.
+New memory: She's grown to five feet.
+Marker: implicit
+
+B3U031
+Old memory: I normally use the self-service laundromat near my old place.
+New memory: I've stopped going there; I use the laundry machines in my new building instead.
+Marker: explicit
+
+B3U032
+Old memory: The spare room is where we keep the exercise equipment.
+New memory: The spare room is a nursery now; the exercise equipment is gone.
+Marker: explicit
+
+=== CONTRADICTORY ===
+
+B3X001
+Old memory: I got my first pair of roller skates for my ninth birthday.
+New memory: My twelfth birthday present was my very first pair of roller skates.
+Marker: none
+
+B3X002
+Old memory: I wrote my farewell letter to my grandmother entirely by hand.
+New memory: My farewell letter to Grandma was typed from start to finish.
+Marker: none
+
+B3X003
+Old memory: My dad drove me to the hospital the day my daughter was born.
+New memory: My neighbor was the driver on the trip to the hospital for my daughter's birth.
+Marker: none
+
+B3X004
+Old memory: My eyes are naturally brown.
+New memory: I know now that my natural eye color is blue.
+Marker: none
+
+B3X005
+Old memory: All my bridesmaids wore blue at my wedding.
+New memory: I remember now that every bridesmaid wore green at my wedding.
+Marker: none
+
+B3X006
+Old memory: My apartment has no windows in the kitchen.
+New memory: The kitchen in my apartment has two windows.
+Marker: none
+
+B3X007
+Old memory: The first bread I ever baked from scratch was a baguette.
+New memory: I began my bread-making adventures with a loaf of banana bread.
+Marker: none
+
+B3X008
+Old memory: I take my coffee black, without milk.
+New memory: I always put milk in my coffee.
+Marker: none
+
+B3X009
+Old memory: I had no mirrors in my bedroom when I was a teenager.
+New memory: I can see now that I had a full-length mirror in that bedroom throughout my teenage years.
+Marker: none
+
+B3X010
+Old memory: I wrote my college application essay without any help.
+New memory: My older sister recently reminded me that she helped me write my college application essay.
+Marker: none
+
+B3X011
+Old memory: I stayed until the end of my nephew’s debut school concert.
+New memory: I left my nephew’s debut school concert halfway through.
+Marker: none
+
+B3X012
+Old memory: My desk at work has no drawers.
+New memory: There are three drawers in my desk at work.
+Marker: none
+
+B3X013
+Old memory: My mother was the first person I told when I got my current job.
+New memory: As soon as I got the offer for my current job, the first person I told was my best friend.
+Marker: none
+
+B3X014
+Old memory: I can't read sheet music at all.
+New memory: I can read sheet music fluently.
+Marker: none
+
+B3X015
+Old memory: My uncle gave me my childhood teddy bear.
+New memory: I've always known it was my aunt who gave me that childhood bear.
+Marker: none
+
+B3X016
+Old memory: I had never played a card game before my freshman year of college.
+New memory: I was already playing card games with my grandparents in elementary school.
+Marker: none
+
+B3X017
+Old memory: The first scarf I made was purple.
+New memory: The scarf I made as a beginner was entirely orange; it was the first one I made.
+Marker: none
+
+B3X018
+Old memory: I spent the night of my thirtieth birthday in a hotel.
+New memory: I slept in my own bed at home on the night of my thirtieth birthday.
+Marker: none
+
+B3X019
+Old memory: I don't eat eggs in any form.
+New memory: I eat scrambled eggs every morning.
+Marker: none
+
+B3X020
+Old memory: I took all the photos on my 2019 road trip using a borrowed camera.
+New memory: I took every photo on that 2019 road trip using my own phone.
+Marker: none
+
+B3X021
+Old memory: I won the spelling bee in sixth grade.
+New memory: I remember now that I was eliminated in the second round of that sixth-grade spelling bee.
+Marker: none
+
+B3X022
+Old memory: Nobody helped me carry the couch into the apartment I rented the summer of my college graduation.
+New memory: Two friends helped me carry that couch into my apartment the summer of my college graduation.
+Marker: none
+
+B3X023
+Old memory: My first attempt at making jam was with strawberries.
+New memory: When I tried making jam for the very first time, I used blackberries.
+Marker: none
+
+B3X024
+Old memory: My apartment is completely carpeted.
+New memory: Every room in my apartment has bare hardwood floors.
+Marker: none
+
+B3X025
+Old memory: I quit the school chess club before the winter break in 2016.
+New memory: I quit the school chess club after the last meeting of the 2016–17 school year.
+Marker: none
+
+B3X026
+Old memory: I finished the puzzle before my friend arrived for our Saturday game night in April 2025.
+New memory: My friend arrived before I had finished the puzzle at that April 2025 game night.
+Marker: none
+
+B3X027
+Old memory: I took the morning flight to Chicago on September 9, 2023.
+New memory: My flight to Chicago on September 9, 2023 left at night, and I took no other flight that day.
+Marker: none
+
+B3X028
+Old memory: My natural hair texture is straight.
+New memory: These days I keep my hair short, but it is naturally curly.
+Marker: none
+
+B3X029
+Old memory: My parents adopted my brother before I started kindergarten.
+New memory: My parents didn't adopt my brother until I was already in high school.
+Marker: none
+
+B3X030
+Old memory: I had my first driving lesson in a manual car.
+New memory: When I took my very first driving lesson, I was in an automatic.
+Marker: none
+
+B3X031
+Old memory: I spent every night of the 2020 camping trip in a tent.
+New memory: I slept in a cabin every night of the 2020 camping trip.
+Marker: none
+
+B3X032
+Old memory: I sent the invitation to my birthday dinner in 2023 by email only.
+New memory: I sent that 2023 birthday dinner invitation by regular mail only.
+Marker: none
+
+B3X033
+Old memory: My middle name on my birth certificate is James.
+New memory: I no longer use my middle name, which is Daniel on my birth certificate.
+Marker: none

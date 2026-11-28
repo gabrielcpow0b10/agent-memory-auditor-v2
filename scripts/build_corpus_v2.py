@@ -53,7 +53,7 @@ NEAR_DUPLICATE = 0.85
 
 TEMPORAL = re.compile(
     r"\b(january|february|march|april|may|june|july|august|september|"
-    r"october|november|december|now|no longer|anymore|since|recently|"
+    r"october|november|december|now|no longer|these days|anymore|since|recently|"
     r"last (?:week|month|year)|this (?:week|month|year|semester|term|fall)|"
     r"as of|starting|started|began|moved|switched|changed|from now on)\b",
     re.IGNORECASE,
