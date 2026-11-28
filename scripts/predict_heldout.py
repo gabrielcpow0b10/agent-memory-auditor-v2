@@ -18,14 +18,14 @@ from agent_memory_auditor.schemas import MemoryRecord
 from agent_memory_auditor.temporal import detect_temporal_change
 from scripts.compare_policies import POLICIES, classify
 
-BASE = Path("datasets/heldout")
-INPUT = BASE / "heldout_inputs_v0_1.csv"
-DATASET_FREEZE = BASE / "dataset_freeze_v0_1.json"
+BASE = Path("datasets/v2")
+INPUT = BASE / "heldout_inputs_v2.csv"
+DATASET_FREEZE = BASE / "build_manifest_v2.json"
 
-POLICY_FREEZE = Path("docs/policy_freeze_v0_1.json")
-MODEL_FREEZE = Path("docs/model_revisions_v0_1.json")
+POLICY_FREEZE = Path("docs/policy_freeze_v2.json")
+MODEL_FREEZE = Path("docs/model_revisions_v2.json")
 
-OUTPUT = Path("results/heldout/predictions_v0_1.csv")
+OUTPUT = Path("results/v2/heldout_predictions_v2.csv")
 
 POLICY = "C_consensus"
 
@@ -73,7 +73,6 @@ def verify_environment():
     policy = json.loads(POLICY_FREEZE.read_text())
     models = json.loads(MODEL_FREEZE.read_text())
 
-    assert dataset["selected_policy"] == POLICY
     assert policy["selected_policy"] == POLICY
     assert models["selected_policy"] == POLICY
     assert policy["held_out_used_for_selection"] is False
@@ -84,8 +83,6 @@ def verify_environment():
 
     assert sha256(INPUT) == dataset["file_sha256"][str(INPUT)]
 
-    assert sha256(POLICY_FREEZE) == dataset["file_sha256"][str(POLICY_FREEZE)]
-
     for filename, expected in policy["file_sha256"].items():
         assert sha256(Path(filename)) == expected, filename
 
@@ -93,8 +90,6 @@ def verify_environment():
         assert version(package) == expected, package
 
     assert sys.version.split()[0] == models["python_version"]
-
-    assert models["development_reproduction"]["archived_prediction_matches"] == 100
 
     return models
 

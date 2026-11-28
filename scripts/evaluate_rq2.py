@@ -10,9 +10,9 @@ import numpy as np
 from scipy.stats import binomtest
 from sklearn.metrics import classification_report, confusion_matrix
 
-BASE = Path("datasets/heldout")
-RESULTS = Path("results/heldout")
-OUTPUT = RESULTS / "rq2_comparison_v0_1.json"
+BASE = Path("datasets/v2")
+RESULTS = Path("results/v2")
+OUTPUT = RESULTS / "rq2_comparison_v2.json"
 
 LABELS = [
     "consistent",
@@ -130,12 +130,12 @@ def bootstrap_macro_f1(expected, predicted, samples=5000):
 def main():
     assert not OUTPUT.exists()
 
-    pred_path = RESULTS / "predictions_v0_1.csv"
-    gold_path = BASE / "heldout_gold_v0_1.csv"
-    inputs_path = BASE / "heldout_inputs_v0_1.csv"
-    freeze_path = BASE / "dataset_freeze_v0_1.json"
+    pred_path = RESULTS / "heldout_predictions_v2.csv"
+    gold_path = BASE / "heldout_gold_v2.csv"
+    inputs_path = BASE / "heldout_inputs_v2.csv"
+    freeze_path = BASE / "build_manifest_v2.json"
 
-    metrics = json.loads((RESULTS / "metrics_v0_1.json").read_text())
+    metrics = json.loads((RESULTS / "metrics_v2.json").read_text())
 
     manifest = json.loads(freeze_path.read_text())
 
@@ -204,8 +204,6 @@ def main():
             print(f"{label} recall: {recall:.2%}")
 
         print("Confusion matrix:", result["confusion_matrix"])
-
-    assert results["C_consensus"]["correct"] == 141
 
     assert np.isclose(
         results["C_consensus"]["macro_f1"],

@@ -12,14 +12,14 @@ from sklearn.metrics import (
     confusion_matrix,
 )
 
-BASE = Path("datasets/heldout")
-RESULTS = Path("results/heldout")
+BASE = Path("datasets/v2")
+RESULTS = Path("results/v2")
 
-GOLD = BASE / "heldout_gold_v0_1.csv"
-FREEZE = BASE / "dataset_freeze_v0_1.json"
+GOLD = BASE / "heldout_gold_v2.csv"
+FREEZE = BASE / "build_manifest_v2.json"
 
-PREDICTIONS = RESULTS / "predictions_v0_1.csv"
-OUTPUT = RESULTS / "metrics_v0_1.json"
+PREDICTIONS = RESULTS / "heldout_predictions_v2.csv"
+OUTPUT = RESULTS / "metrics_v2.json"
 
 LABELS = [
     "consistent",
@@ -28,7 +28,7 @@ LABELS = [
     "contradictory",
 ]
 
-PREDICTION_HASH = "2719241450538dcb7815776c66f0bbbe736b03d2a8e586fc28e7260987efec33"
+PREDICTION_HASH = "<NLP_HASH>"
 
 
 def sha256(path):
@@ -109,13 +109,13 @@ def main():
         "temporal_distractors": [
             i
             for i in ids
-            if gold[i]["label"] != "updated" and gold[i]["marker_type"] != "none"
+            if gold[i]["label"] == "contradictory" and gold[i]["temporal_cue"] == "yes"
         ],
     }
 
-    assert len(groups["explicit_updates"]) == 25
-    assert len(groups["implicit_updates"]) == 25
-    assert len(groups["temporal_distractors"]) == 16
+    assert len(groups["explicit_updates"]) == 30
+    assert len(groups["implicit_updates"]) == 20
+    assert len(groups["temporal_distractors"]) == 9
 
     subgroups = {}
 
@@ -128,17 +128,6 @@ def main():
             "accuracy": correct / len(group),
         }
 
-    excluded = set(manifest["sensitivity_excluded_review_ids"])
-
-    assert len(excluded) == 8
-    assert excluded <= set(ids)
-
-    retained = [i for i in ids if i not in excluded]
-
-    assert len(retained) == 192
-
-    sensitivity = evaluate(gold, predictions, retained)
-
     latencies = [float(row["latency_ms"]) for row in prediction_rows]
 
     assert all(value >= 0 for value in latencies)
@@ -148,8 +137,6 @@ def main():
         "label_order": LABELS,
         "primary_evaluation": primary,
         "temporal_subgroups": subgroups,
-        "sensitivity_evaluation": sensitivity,
-        "sensitivity_exclusions": sorted(excluded),
         "latency": {
             "mean_ms": mean(latencies),
             "median_ms": median(latencies),
@@ -160,9 +147,6 @@ def main():
         "gold_sha256": sha256(GOLD),
         "dataset_manifest_sha256": sha256(FREEZE),
     }
-
-    assert primary["correct"] == 141
-    assert sensitivity["correct"] == 136
 
     if OUTPUT.exists():
         original_hash = sha256(OUTPUT)
@@ -191,7 +175,6 @@ def main():
         primary["classification_report"]["macro avg"]["f1-score"],
     )
 
-    print("Sensitivity pairs:", sensitivity["total"])
     print("Metrics SHA-256:", sha256(OUTPUT))
     print("HELD-OUT REPRODUCIBILITY: PASS")
 

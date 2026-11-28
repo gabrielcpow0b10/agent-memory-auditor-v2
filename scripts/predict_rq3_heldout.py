@@ -18,13 +18,13 @@ from scripts.evaluate_rq3 import (
     sha256,
 )
 
-FREEZE = Path("docs/rq3_freeze_v0_1.json")
+FREEZE = Path("docs/rq3_freeze_v2.json")
 
-INPUT = Path("datasets/heldout/heldout_inputs_v0_1.csv")
+INPUT = Path("datasets/v2/heldout_inputs_v2.csv")
 
-OUTPUT = Path("results/rq3/heldout_v0_1.jsonl")
+OUTPUT = Path("results/v2/rq3_heldout_v2.jsonl")
 
-FREEZE_HASH = "e4aa509b21496eb589abbb1091f2f5812faf67e51353f1f840fdb3c3efe56b6e"
+FREEZE_HASH = "<FREEZE_HASH>"
 
 
 def verify_configuration():

@@ -14,15 +14,15 @@ ROOT = Path(__file__).resolve().parents[1]
 EXPERIMENTS = [
     (
         "scripts.score_heldout",
-        "results/heldout/metrics_v0_1.json",
+        "results/v2/metrics_v2.json",
     ),
     (
         "scripts.analyze_heldout",
-        "results/heldout/error_diagnostics_v0_1.json",
+        "results/v2/error_diagnostics_v2.json",
     ),
     (
         "scripts.evaluate_rq2",
-        "results/heldout/rq2_comparison_v0_1.json",
+        "results/v2/rq2_comparison_v2.json",
     ),
     (
         "scripts.score_rq1",
@@ -34,7 +34,7 @@ EXPERIMENTS = [
     ),
     (
         "scripts.score_rq3",
-        "results/rq3/metrics_v0_1.json",
+        "results/v2/rq3_metrics_v2.json",
     ),
 ]
 

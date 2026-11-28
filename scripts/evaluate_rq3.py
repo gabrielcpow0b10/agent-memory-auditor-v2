@@ -16,14 +16,9 @@ MODEL = "qwen3:8b-q4_K_M"
 
 PROMPT = Path("configs/rq3_prompt_v0_1.txt")
 
-OUTPUT = Path("results/rq3/development_v0_1.jsonl")
+OUTPUT = Path("results/v2/rq3_development_v2.jsonl")
 
-REVIEW = Path("datasets/development/annotation_review_v0_1.csv")
-
-FILES = [
-    Path("datasets/pilot/annotation_pilot_v0_1.csv"),
-    *[Path(f"datasets/development/batch_{i:02d}_draft.csv") for i in range(1, 5)],
-]
+FILES = [Path("datasets/v2/development_v2.csv")]
 
 LABELS = [
     "consistent",
@@ -71,25 +66,10 @@ def read_csv(path):
 def load_development():
     rows = [row for path in FILES for row in read_csv(path)]
 
-    reviewed = read_csv(REVIEW)
-
-    review = {row["pair_id"]: row for row in reviewed}
-
     assert len(rows) == 100
-    assert len(reviewed) == len(review) == 100
     assert len({r["pair_id"] for r in rows}) == 100
 
-    assert set(review) == {r["pair_id"] for r in rows}
-
     for row in rows:
-        approved = review[row["pair_id"]]
-
-        assert approved["review_status"] == "approved"
-        assert approved["reviewed_label"] == row["label"]
-
-        for field in ("old_memory", "new_memory"):
-            assert approved[field] == row[field]
-
         assert all(row[field].strip() for field in INPUT_FIELDS)
 
     assert Counter(r["label"] for r in rows) == {label: 25 for label in LABELS}

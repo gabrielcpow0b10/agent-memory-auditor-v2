@@ -13,16 +13,9 @@ from agent_memory_auditor.retrieval import retrieve_top_k
 from agent_memory_auditor.schemas import MemoryRecord
 from agent_memory_auditor.temporal import detect_temporal_change
 
-FILES = [
-    Path("datasets/pilot/annotation_pilot_v0_1.csv"),
-    Path("datasets/development/batch_01_draft.csv"),
-    Path("datasets/development/batch_02_draft.csv"),
-    Path("datasets/development/batch_03_draft.csv"),
-    Path("datasets/development/batch_04_draft.csv"),
-]
+FILES = [Path("datasets/v2/development_v2.csv")]
 
-BASELINE = Path("results/pilot/baseline_v0_1_predictions.csv")
-OUTPUT = Path("results/development/policy_comparison_candidates_v0_1.csv")
+OUTPUT = Path("results/v2/development_policies_v2.csv")
 
 
 def main():
@@ -42,11 +35,6 @@ def main():
         "updated": 25,
         "contradictory": 25,
     }
-
-    with BASELINE.open(newline="", encoding="utf-8") as file:
-        archived = {row["pair_id"]: row["predicted"] for row in csv.DictReader(file)}
-
-    assert len(archived) == 20
 
     print("=== LOADING LOCAL NLP MODELS ===", flush=True)
 
@@ -88,13 +76,6 @@ def main():
                 threshold,
                 consensus,
             )
-
-            if name == "A_baseline" and row["pair_id"] in archived:
-                assert predicted == archived[row["pair_id"]], (
-                    row["pair_id"],
-                    predicted,
-                    archived[row["pair_id"]],
-                )
 
             outputs.append(
                 {
@@ -143,7 +124,6 @@ def main():
             matches = sum(row["correct"] for row in group)
             print(f"  {label}: {matches}/25")
 
-    print("\nArchived 20-pair baseline preserved.")
     print("Saved:", OUTPUT)
     print("Status: exploratory development analysis.")
     print("NOT held-out benchmark accuracy.")

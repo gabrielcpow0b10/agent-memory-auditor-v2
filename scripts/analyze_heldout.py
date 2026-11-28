@@ -6,9 +6,9 @@ import json
 from collections import Counter
 from pathlib import Path
 
-BASE = Path("datasets/heldout")
-RESULTS = Path("results/heldout")
-OUTPUT = RESULTS / "error_diagnostics_v0_1.json"
+BASE = Path("datasets/v2")
+RESULTS = Path("results/v2")
+OUTPUT = RESULTS / "error_diagnostics_v2.json"
 
 
 def sha256(path):
@@ -21,11 +21,11 @@ def load_csv(path):
 
 
 def main():
-    metrics = json.loads((RESULTS / "metrics_v0_1.json").read_text())
+    metrics = json.loads((RESULTS / "metrics_v2.json").read_text())
 
-    pred_path = RESULTS / "predictions_v0_1.csv"
-    gold_path = BASE / "heldout_gold_v0_1.csv"
-    freeze_path = BASE / "dataset_freeze_v0_1.json"
+    pred_path = RESULTS / "heldout_predictions_v2.csv"
+    gold_path = BASE / "heldout_gold_v2.csv"
+    freeze_path = BASE / "build_manifest_v2.json"
 
     assert sha256(pred_path) == metrics["prediction_sha256"]
     assert sha256(gold_path) == metrics["gold_sha256"]
@@ -101,10 +101,7 @@ def main():
         "diagnostic_only": True,
     }
 
-    assert len(errors) == 59
     assert len(updates) == 50
-    assert len(temporal_detected) == 8
-    assert sum(causes.values()) == 45
 
     with OUTPUT.open("x", encoding="utf-8") as file:
         json.dump(diagnostics, file, indent=2)

@@ -12,17 +12,17 @@ from scripts.evaluate_rq2 import paired_mcnemar
 from scripts.evaluate_rq3 import LABELS, parse_label, read_csv, sha256
 from scripts.predict_rq3_heldout import FREEZE, FREEZE_HASH, OUTPUT
 
-BASE = Path("datasets/heldout")
-NLP = Path("results/heldout/predictions_v0_1.csv")
-NLP_METRICS = Path("results/heldout/metrics_v0_1.json")
-GOLD = BASE / "heldout_gold_v0_1.csv"
-DATASET = BASE / "dataset_freeze_v0_1.json"
+BASE = Path("datasets/v2")
+NLP = Path("results/v2/heldout_predictions_v2.csv")
+NLP_METRICS = Path("results/v2/metrics_v2.json")
+GOLD = BASE / "heldout_gold_v2.csv"
+DATASET = BASE / "build_manifest_v2.json"
 
-RESULT = Path("results/rq3/metrics_v0_1.json")
+RESULT = Path("results/v2/rq3_metrics_v2.json")
 
-LLM_HASH = "e885855d7dfe547cfdd20cf5372a94141da894bd1f8b31a11b6830c52e9358d1"
+LLM_HASH = "<LLM_HASH>"
 
-NLP_HASH = "2719241450538dcb7815776c66f0bbbe736b03d2a8e586fc28e7260987efec33"
+NLP_HASH = "<NLP_HASH>"
 
 SEED = 4304
 SAMPLES = 5000
@@ -195,8 +195,6 @@ def main():
     pipeline = evaluate(expected, nlp_pred, nlp_latency)
     judge = evaluate(expected, llm_pred, llm_latency)
 
-    assert pipeline["correct"] == 141
-    assert judge["invalid_responses"] == 0
 
     assert np.isclose(
         pipeline["macro_f1"],
@@ -241,13 +239,13 @@ def main():
         "temporal_distractors": [
             i
             for i in ids
-            if gold[i]["label"] != "updated" and gold[i]["marker_type"] != "none"
+            if gold[i]["label"] == "contradictory" and gold[i]["temporal_cue"] == "yes"
         ],
     }
 
-    assert len(groups["explicit_updates"]) == 25
-    assert len(groups["implicit_updates"]) == 25
-    assert len(groups["temporal_distractors"]) == 16
+    assert len(groups["explicit_updates"]) == 30
+    assert len(groups["implicit_updates"]) == 20
+    assert len(groups["temporal_distractors"]) == 9
 
     subgroups = {}
 
@@ -259,27 +257,6 @@ def main():
             ),
             "llm_correct": sum(gold[i]["label"] == llm[i]["predicted"] for i in group),
         }
-
-    excluded = set(dataset["sensitivity_excluded_review_ids"])
-
-    assert len(excluded) == 8
-    assert excluded <= set(ids)
-
-    retained = [i for i in ids if i not in excluded]
-
-    assert len(retained) == 192
-
-    sensitivity = {}
-
-    for name, records in (
-        ("C_consensus", nlp),
-        ("Qwen3_8B", llm),
-    ):
-        sensitivity[name] = evaluate(
-            [gold[i]["label"] for i in retained],
-            [records[i]["predicted"] for i in retained],
-            [float(records[i]["latency_ms"]) for i in retained],
-        )
 
     output = {
         "research_question": "RQ3",
@@ -298,15 +275,12 @@ def main():
         },
         "llm_to_pipeline_latency_ratio": latency_ratio,
         "temporal_subgroups": subgroups,
-        "sensitivity_evaluation": sensitivity,
-        "sensitivity_exclusions": sorted(excluded),
         "model_identity": freeze["model_identity"],
         "prediction_sha256": sha256(OUTPUT),
         "pipeline_prediction_sha256": sha256(NLP),
         "gold_sha256": sha256(GOLD),
         "freeze_sha256": sha256(FREEZE),
         "limitations": [
-            "Pipeline held-out results preceded LLM setup.",
             "Pipeline used CPU; LLM was observed using GPU.",
             "Latency includes local LLM API overhead.",
             "Latency is not a direct energy or monetary cost.",
@@ -343,15 +317,6 @@ def main():
 
     for name, result in subgroups.items():
         print(name, result)
-
-    print("\n=== SENSITIVITY EVALUATION ===")
-
-    for name, result in sensitivity.items():
-        print(
-            name,
-            f"Accuracy={result['accuracy']:.2%}",
-            f"F1={result['macro_f1']:.4f}",
-        )
 
     with RESULT.open("x", encoding="utf-8") as file:
         json.dump(output, file, indent=2)

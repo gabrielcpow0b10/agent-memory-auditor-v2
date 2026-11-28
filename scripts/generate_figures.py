@@ -15,8 +15,8 @@ OUTPUT = Path("docs/figures")
 SOURCES = {
     "rq1": Path("results/rq1/metrics_v0_1.json"),
     "rq1_stats": Path("results/rq1/statistics_v0_1.json"),
-    "rq2": Path("results/heldout/rq2_comparison_v0_1.json"),
-    "rq3": Path("results/rq3/metrics_v0_1.json"),
+    "rq2": Path("results/v2/rq2_comparison_v2.json"),
+    "rq3": Path("results/v2/rq3_metrics_v2.json"),
 }
 
 NAVY = "#142B45"
@@ -409,7 +409,7 @@ def temporal_policies(data):
         series,
         "04_rq2_temporal_policies",
         "200 held-out pairs; shared NLI conflicts. "
-        "Neither McNemar comparison reached p < 0.05.",
+        "Paired McNemar tests in results/v2/rq2_comparison_v2.json.",
     )
 
 
@@ -557,7 +557,7 @@ def accuracy_latency(data):
 
     ax.set_xscale("log")
     ax.set_xlim(20, 2500)
-    ax.set_ylim(50, 100)
+    ax.set_ylim(0, 100)
     ax.set_title("RQ3 — Accuracy and Latency Trade-off")
     ax.set_xlabel("Mean latency (ms, logarithmic scale)")
     ax.set_ylabel("Accuracy (%)")
@@ -672,7 +672,7 @@ def main():
     assert hashes == {str(path): sha256(path) for path in SOURCES.values()}
 
     manifest = {
-        "version": "research-figures-v0.1",
+        "version": "research-figures-v2",
         "python": platform.python_version(),
         "matplotlib": mpl.__version__,
         "numpy": np.__version__,
@@ -691,7 +691,7 @@ def main():
         "figure_sha256": {str(path): sha256(path) for path in GENERATED},
     }
 
-    manifest_path = OUTPUT / "manifest_v0_1.json"
+    manifest_path = OUTPUT / "manifest_v2.json"
 
     manifest_path.write_text(
         json.dumps(manifest, indent=2) + "\n",

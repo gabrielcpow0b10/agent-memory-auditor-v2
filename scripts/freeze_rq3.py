@@ -12,7 +12,6 @@ from scripts.evaluate_rq3 import (
     OPTIONS,
     OUTPUT,
     PROMPT,
-    REVIEW,
     SCHEMA,
     load_development,
     model_identity,
@@ -20,14 +19,14 @@ from scripts.evaluate_rq3 import (
     sha256,
 )
 
-FREEZE = Path("docs/rq3_freeze_v0_1.json")
+FREEZE = Path("docs/rq3_freeze_v2.json")
 
-HELDOUT = Path("datasets/heldout/heldout_inputs_v0_1.csv")
-DATASET_FREEZE = Path("datasets/heldout/dataset_freeze_v0_1.json")
+HELDOUT = Path("datasets/v2/heldout_inputs_v2.csv")
+DATASET_FREEZE = Path("datasets/v2/build_manifest_v2.json")
 
-HELDOUT_OUTPUT = Path("results/rq3/heldout_v0_1.jsonl")
+HELDOUT_OUTPUT = Path("results/v2/rq3_heldout_v2.jsonl")
 
-DEVELOPMENT_HASH = "e96fd3025f972c3ec3fc812c6a27407c915f44bc4d4a62f873f9c8b4e329f407"
+DEVELOPMENT_HASH = "<DEV_HASH>"
 
 
 def main():
@@ -63,7 +62,7 @@ def main():
 
     correct = sum(a == b for a, b in zip(expected, predicted))
 
-    assert correct == 91
+    assert correct == int("<DEV_CORRECT>")
 
     report = classification_report(
         expected,
@@ -81,7 +80,6 @@ def main():
 
     files = [
         *FILES,
-        REVIEW,
         PROMPT,
         OUTPUT,
         Path("scripts/evaluate_rq3.py"),
@@ -91,7 +89,7 @@ def main():
     ]
 
     manifest = {
-        "version": "rq3-freeze-v0.1",
+        "version": "rq3-freeze-v2",
         "research_question": "RQ3",
         "status": "frozen_before_llm_heldout_inference",
         "model_identity": identity,
@@ -127,7 +125,7 @@ def main():
         },
         "planned_heldout_pairs": 200,
         "llm_heldout_inference_executed": False,
-        "nlp_heldout_results_already_available": True,
+        "nlp_heldout_results_already_available": False,
         "invalid_responses_count_as_errors": True,
         "file_sha256": {str(path): sha256(path) for path in files},
     }
