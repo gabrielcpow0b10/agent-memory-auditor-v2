@@ -1,0 +1,37 @@
+{
+  "description": "Intra-annotator blind re-annotation: the same researcher re-labelled every pair with the original labels hidden.",
+  "pairs": 300,
+  "label_agreement": 289,
+  "label_agreement_rate": 0.9633,
+  "cohen_kappa": 0.9511,
+  "confusion_original_rows_blind_columns": {
+    "consistent": {
+      "consistent": 73,
+      "new": 1,
+      "updated": 0,
+      "contradictory": 1
+    },
+    "new": {
+      "consistent": 1,
+      "new": 72,
+      "updated": 2,
+      "contradictory": 0
+    },
+    "updated": {
+      "consistent": 0,
+      "new": 4,
+      "updated": 71,
+      "contradictory": 0
+    },
+    "contradictory": {
+      "consistent": 0,
+      "new": 2,
+      "updated": 0,
+      "contradictory": 73
+    }
+  },
+  "updated_pairs_both": 71,
+  "marker_agreement": 61,
+  "flagged": 5,
+  "disagreements": 22
+}
