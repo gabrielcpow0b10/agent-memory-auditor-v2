@@ -184,6 +184,9 @@ def test_full_build_produces_balanced_blind_split(tmp_path, monkeypatch):
 
     inputs = list(csv.DictReader((out / "heldout_inputs_v2.csv").open()))
     assert len(inputs) == 200
+    assert {r["review_id"] for r in inputs} == {f"R{i:03d}" for i in range(1, 201)}
+    gold = list(csv.DictReader((out / "heldout_gold_v2.csv").open()))
+    assert {r["temporal_cue"] for r in gold} <= {"yes", "no"}
     assert "label" not in inputs[0] and "pair_id" not in inputs[0]
     assert all(r["new_timestamp"] > r["old_timestamp"] for r in corpus)
     assert (

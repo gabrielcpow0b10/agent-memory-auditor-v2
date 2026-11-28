@@ -1,0 +1,39 @@
+{
+  "name": "agent-memory-auditor corpus v2",
+  "version": "0.2.0",
+  "seed": 4304,
+  "total_pairs": 300,
+  "source_distribution": {
+    "hand_written": 150,
+    "dnli_adapted": 150
+  },
+  "label_distribution": {
+    "consistent": 75,
+    "new": 75,
+    "updated": 75,
+    "contradictory": 75
+  },
+  "split_distribution": {
+    "development/consistent": 25,
+    "development/contradictory": 25,
+    "development/new": 25,
+    "development/updated": 25,
+    "heldout/consistent": 50,
+    "heldout/contradictory": 50,
+    "heldout/new": 50,
+    "heldout/updated": 50
+  },
+  "input_sha256": {
+    "datasets/corpus/hand_pairs_v2.txt": "e4ef9cb108d78aa9c4100463361d5042df972fce597be225b0e9324cdac3dde1",
+    "datasets/pilot/annotation_pilot_v0_1.csv": "6cfcc656aefa6418659d70ec6a850f3819fa3248d537cc1493bf85eb350fa8e7",
+    "datasets/corpus/dnli_adapted_v2.csv": "f2bc221880c34101f73ecb4e41e24e18e224914edfb59a2f6787a9cfcbb25599"
+  },
+  "file_sha256": {
+    "datasets/v2/corpus_v2.csv": "8235ea8d50050dec880529fe4e313b74bdb72265e770922b28e879076691e7f5",
+    "datasets/v2/development_v2.csv": "bc3ca33f93a3a3e4b3c5bcbfdd98a5b7665c13231cc4a21e3e4e6ee22ff44d44",
+    "datasets/v2/heldout_gold_v2.csv": "eb18a6d871fd07093805a7058edd97ee302136648554177d3dc948a07bcc2a30",
+    "datasets/v2/heldout_inputs_v2.csv": "4f2ed3c8be4a600a331a75306a14d2d2bd26a4518b7ed6495dde7c195fc66948",
+    "datasets/v2/heldout_mapping_v2.csv": "38d4fd3b8fd1d97c614927ab682ba7da5234d33c80968d2bfe27f8803b99adc6"
+  },
+  "status": "built_before_heldout_evaluation"
+}

@@ -1,0 +1,201 @@
+review_id,old_memory,new_memory,old_timestamp,new_timestamp
+R001,"My son is the same height as me, at five foot eight.",He's grown another three inches and is taller than me now.,2026-01-28T08:00:00+00:00,2026-06-04T14:00:00+00:00
+R002,I work at a bank.,I no longer work at the bank and now teach mathematics.,2025-02-09T11:00:00+00:00,2025-03-14T15:00:00+00:00
+R003,My landlord lets me paint the walls.,My landlord also said I could put up shelves if I patch the holes later.,2025-01-17T13:00:00+00:00,2025-02-28T16:00:00+00:00
+R004,"I used to own a casino, and it kept me pretty busy.",I'm a former casino owner.,2025-06-23T19:00:00+00:00,2025-11-11T00:00:00+00:00
+R005,I wrote my college application essay without any help.,My older sister recently reminded me that she helped me write my college application essay.,2025-10-03T18:00:00+00:00,2026-06-10T20:00:00+00:00
+R006,"I'm five foot one, and my sister is a couple of inches taller than me.","My sister and I both learned to sew from our grandmother, who let us practice with scraps from her fabric basket.",2025-05-28T18:00:00+00:00,2025-06-05T20:00:00+00:00
+R007,I've got ten tattoos.,"I got five more tattoos, bringing my total to fifteen.",2025-04-27T08:00:00+00:00,2026-01-17T11:00:00+00:00
+R008,My partner and I recently separated.,"Since the separation, I've entered a relationship.",2025-05-23T11:00:00+00:00,2025-11-18T17:00:00+00:00
+R009,I eat cake while I work on graphic design.,My graphic design career is over; I work in law enforcement now.,2026-01-26T09:00:00+00:00,2026-09-30T11:00:00+00:00
+R010,"I'm a personal chef, and I'd love to open a restaurant someday.",I stopped working as a personal chef and sell insurance now.,2025-02-23T14:00:00+00:00,2025-11-04T16:00:00+00:00
+R011,I work in sales.,I quit working in sales. I'm a barber now.,2025-05-04T14:00:00+00:00,2025-07-15T14:00:00+00:00
+R012,My brother is six foot two.,"My brother makes his own birthday cards, even for relatives he rarely sees.",2025-04-04T10:00:00+00:00,2025-06-08T10:00:00+00:00
+R013,I'm single and live on my own.,I'm looking for a new partner.,2025-02-06T16:00:00+00:00,2025-07-23T20:00:00+00:00
+R014,"I'm only five foot three, the shortest in my family. I've always been too short.",I'm tall.,2025-01-15T09:00:00+00:00,2025-02-09T10:00:00+00:00
+R015,I've been getting my hair cut at the place near the mall.,I switched to the barber across from the post office after my last haircut there.,2025-06-10T18:00:00+00:00,2025-11-07T22:00:00+00:00
+R016,I like the smell of rain on hot pavement.,That smell when it rains on a hot sidewalk is one I really enjoy.,2025-02-19T13:00:00+00:00,2025-07-30T13:00:00+00:00
+R017,"I'm five foot three, the shortest person in my family.",I'm in the 99th percentile for height.,2025-08-07T09:00:00+00:00,2026-02-21T15:00:00+00:00
+R018,I always get fries for my two dogs when I go to McDonald's.,I adopted nine more dogs. All eleven get fries when I go to McDonald’s.,2025-03-30T20:00:00+00:00,2025-10-15T22:00:00+00:00
+R019,I keep a little toolbox in my car.,I carry an extra pair of sunglasses in there as well.,2025-03-23T20:00:00+00:00,2025-07-29T01:00:00+00:00
+R020,I have a raincoat that folds into its own pocket.,I keep a pack of tissues in my coat pocket.,2025-09-30T09:00:00+00:00,2026-02-04T11:00:00+00:00
+R021,I've been working on a character voice for the radio.,My radio work involves doing a character voice.,2025-09-05T17:00:00+00:00,2026-04-05T21:00:00+00:00
+R022,I'm an avid runner.,I run.,2025-09-10T20:00:00+00:00,2026-01-29T22:00:00+00:00
+R023,"I sell paper for a living, and it's pretty boring.","I used to sell paper, but my job is in finance now.",2025-12-16T11:00:00+00:00,2026-02-22T16:00:00+00:00
+R024,"I work from a small desk in my bedroom now, not from the kitchen table.","My workspace is now a little desk in my bedroom, rather than the kitchen table.",2025-04-22T13:00:00+00:00,2025-10-17T14:00:00+00:00
+R025,I give my daughter ten dollars a week.,I raised it to fifteen.,2025-11-08T10:00:00+00:00,2026-01-05T12:00:00+00:00
+R026,"I'm too short to reach the shelves, so I'm not much help there.",I'm almost seven feet tall.,2025-10-30T18:00:00+00:00,2026-06-27T22:00:00+00:00
+R027,I'm a middle school art teacher.,I no longer teach art at middle school; I work as a scientist.,2025-08-30T14:00:00+00:00,2025-12-14T14:00:00+00:00
+R028,"I have three brothers, and the youngest is still at school.",My oldest brother makes a huge pot of chili whenever the family gets together.,2026-01-01T19:00:00+00:00,2026-04-22T20:00:00+00:00
+R029,My usual route to the park is through the alley.,"The alley is blocked off, so I go around the block instead these days.",2025-12-05T08:00:00+00:00,2025-12-29T08:00:00+00:00
+R030,I spent the night of my thirtieth birthday in a hotel.,I slept in my own bed at home on the night of my thirtieth birthday.,2025-11-06T18:00:00+00:00,2026-04-22T00:00:00+00:00
+R031,My natural hair texture is straight.,"These days I keep my hair short, but it is naturally curly.",2025-04-13T17:00:00+00:00,2025-05-07T23:00:00+00:00
+R032,"I don't go out much, and neither does my mom. She's my favorite person.",My mom is my favorite person in the world.,2025-05-02T13:00:00+00:00,2025-10-05T13:00:00+00:00
+R033,I stayed until the end of my nephew’s debut school concert.,I left my nephew’s debut school concert halfway through.,2026-02-22T17:00:00+00:00,2026-12-17T21:00:00+00:00
+R034,I'm not working anymore.,I'm trying to start my own company in the gaming industry.,2025-10-12T10:00:00+00:00,2026-03-13T11:00:00+00:00
+R035,I've got blue eyes and curly brown hair.,My hair is brown.,2026-01-25T20:00:00+00:00,2026-02-06T00:00:00+00:00
+R036,I'm the youngest of eight kids.,I'm the youngest of twelve kids.,2025-02-10T19:00:00+00:00,2025-10-15T22:00:00+00:00
+R037,I play with my Barbies alone because I don't have any siblings.,"In the fall, I go up north to visit my sibling.",2025-10-20T12:00:00+00:00,2025-11-19T14:00:00+00:00
+R038,"I'm tall and blonde, so I should really consider modeling.",I'm only five feet tall.,2025-04-07T15:00:00+00:00,2025-04-19T15:00:00+00:00
+R039,I work with pharmaceuticals.,I'm in the pharmaceutical industry.,2025-05-19T11:00:00+00:00,2025-09-19T13:00:00+00:00
+R040,"I used to get picked on because I'm short, so I'd rather stay home.",I'm taller than average.,2025-05-01T12:00:00+00:00,2025-09-25T12:00:00+00:00
+R041,I went to college in Maryland.,I'd like to become a fashion designer.,2025-11-18T18:00:00+00:00,2026-03-06T19:00:00+00:00
+R042,My apartment has no windows in the kitchen.,The kitchen in my apartment has two windows.,2025-07-13T14:00:00+00:00,2025-09-07T16:00:00+00:00
+R043,I had no mirrors in my bedroom when I was a teenager.,I can see now that I had a full-length mirror in that bedroom throughout my teenage years.,2025-02-06T10:00:00+00:00,2025-11-02T11:00:00+00:00
+R044,I work as a librarian.,I gave up my library job to become a wedding planner.,2025-08-02T10:00:00+00:00,2026-05-01T14:00:00+00:00
+R045,Nobody helped me carry the couch into the apartment I rented the summer of my college graduation.,Two friends helped me carry that couch into my apartment the summer of my college graduation.,2025-05-05T17:00:00+00:00,2025-12-13T22:00:00+00:00
+R046,I make money photographing married couples.,I enjoy taking pictures.,2025-04-21T15:00:00+00:00,2025-08-22T21:00:00+00:00
+R047,I was born in Madrid.,I was born in Lisbon.,2026-01-05T16:00:00+00:00,2026-02-09T21:00:00+00:00
+R048,I'm so tall that I'd probably stick out like a sore thumb.,"Actually, I'm really short.",2026-02-13T19:00:00+00:00,2026-04-19T22:00:00+00:00
+R049,I prefer to order soup when I eat at that cafe.,They bake their own rolls there.,2025-08-25T16:00:00+00:00,2025-10-18T16:00:00+00:00
+R050,I have an old gas grill on the patio.,I installed an electric grill in the gas grill's spot on the patio.,2025-01-06T17:00:00+00:00,2025-03-17T21:00:00+00:00
+R051,I live in Miami.,I moved to Boston last month.,2025-06-14T16:00:00+00:00,2026-01-31T18:00:00+00:00
+R052,I have more than one child.,I have multiple children.,2025-01-11T18:00:00+00:00,2025-05-06T18:00:00+00:00
+R053,I grew up with three siblings and never traveled.,"Looking back, I grew up with twelve siblings and never traveled.",2025-03-08T13:00:00+00:00,2025-05-23T18:00:00+00:00
+R054,I work as a contractor for a cab company.,I started working as a freelance designer for a living.,2025-11-27T20:00:00+00:00,2026-08-07T00:00:00+00:00
+R055,I speak Spanish fluently.,I am fluent in Spanish.,2025-02-14T12:00:00+00:00,2025-06-08T13:00:00+00:00
+R056,I prefer a booth to a table in a restaurant.,"If the restaurant has both, I'd rather sit in a booth.",2026-03-01T11:00:00+00:00,2026-10-18T17:00:00+00:00
+R057,I have just one son.,"I had another son, so I have two boys.",2025-01-21T17:00:00+00:00,2025-08-23T21:00:00+00:00
+R058,My friend and I play trivia together.,We're both terrible at the celebrity questions.,2025-08-08T09:00:00+00:00,2025-08-23T13:00:00+00:00
+R059,I don't have any pets because I'm rarely home playing rock music.,I adopted a shaggy dog.,2025-08-11T15:00:00+00:00,2026-01-22T20:00:00+00:00
+R060,My uncle gave me my childhood teddy bear.,I've always known it was my aunt who gave me that childhood bear.,2025-05-19T18:00:00+00:00,2025-06-11T21:00:00+00:00
+R061,My uncle makes his own hot sauce.,My uncle gave me a few empty bottles to refill at his place.,2025-06-03T12:00:00+00:00,2025-11-11T15:00:00+00:00
+R062,I always save the ticket stub from a movie I see in person.,I hang on to every ticket stub from my trips to the cinema.,2025-09-01T14:00:00+00:00,2026-04-07T15:00:00+00:00
+R063,I've never been out of the country.,I've never traveled abroad.,2025-10-03T12:00:00+00:00,2026-05-16T13:00:00+00:00
+R064,The first bread I ever baked from scratch was a baguette.,I began my bread-making adventures with a loaf of banana bread.,2025-06-23T10:00:00+00:00,2025-11-05T11:00:00+00:00
+R065,My wife loves our two cats and our dog more than me.,We adopted two more cats. My wife loves all four cats and our dog more than me.,2025-12-10T12:00:00+00:00,2026-05-12T17:00:00+00:00
+R066,The spare room is where we keep the exercise equipment.,The spare room is a nursery now; the exercise equipment is gone.,2025-08-09T20:00:00+00:00,2026-04-06T02:00:00+00:00
+R067,"I'm a big, tall guy.",I'm too short to reach the top shelf.,2025-06-24T16:00:00+00:00,2025-09-07T16:00:00+00:00
+R068,I'm fond of Seattle.,I really like Seattle.,2025-07-30T14:00:00+00:00,2026-03-30T17:00:00+00:00
+R069,I leave some birdseed on the back step.,A squirrel has figured out where I keep the bag of seed.,2025-06-04T15:00:00+00:00,2025-10-11T17:00:00+00:00
+R070,My primary phone is an Android phone.,I started using an iPhone as my primary phone.,2025-01-29T17:00:00+00:00,2025-10-01T18:00:00+00:00
+R071,I started a puzzle with my partner last weekend.,We're doing it on the coffee table.,2025-11-20T11:00:00+00:00,2026-08-12T14:00:00+00:00
+R072,"I live close by, so not having a car isn't a problem.",I've gone from not having a car to owning a black one.,2025-11-10T16:00:00+00:00,2026-08-13T19:00:00+00:00
+R073,I normally use the self-service laundromat near my old place.,I've stopped going there; I use the laundry machines in my new building instead.,2025-04-18T17:00:00+00:00,2025-08-09T18:00:00+00:00
+R074,I'm going to school to study writing.,I'm a college student.,2025-10-07T09:00:00+00:00,2026-01-02T12:00:00+00:00
+R075,"I'm five foot six, so I usually have to shorten the trousers I buy.","At 5 feet 6 inches tall, I normally need to have my trousers hemmed.",2025-09-06T12:00:00+00:00,2025-11-24T13:00:00+00:00
+R076,I keep the bedroom window slightly open at night.,I sleep with my bedroom window cracked open.,2025-03-05T10:00:00+00:00,2025-12-27T12:00:00+00:00
+R077,I've been at my job for seven years.,I work on a production line with machines.,2025-10-21T08:00:00+00:00,2026-05-11T10:00:00+00:00
+R078,I'm taking online classes.,I'll finish school this year.,2025-03-30T18:00:00+00:00,2025-10-26T23:00:00+00:00
+R079,The only place I keep my important receipts is a drawer in the hall.,I started filing every important receipt in a folder in my filing cabinet.,2025-01-24T17:00:00+00:00,2025-04-23T18:00:00+00:00
+R080,I'm a student from California.,I find clothes restrictive.,2025-11-07T17:00:00+00:00,2026-08-15T18:00:00+00:00
+R081,I left my small town to work in construction.,"I used to work in construction, but I teach kindergarten now.",2025-05-12T17:00:00+00:00,2026-01-03T23:00:00+00:00
+R082,I bumped my head on a doorframe because I'm six feet tall.,I'm five foot three and the shortest person in my family.,2025-06-24T13:00:00+00:00,2025-10-14T18:00:00+00:00
+R083,"I enjoy basketball, even though I'm very short.",I'm six feet tall.,2026-01-13T20:00:00+00:00,2026-06-18T02:00:00+00:00
+R084,I'm short and round.,I'm short.,2025-05-06T11:00:00+00:00,2025-06-05T16:00:00+00:00
+R085,The living room gets direct sun in the afternoon.,I'm thinking about buying a washable rug for it.,2025-07-01T15:00:00+00:00,2026-03-25T21:00:00+00:00
+R086,"I love dogs, but I'm allergic to them.",I can't stand dogs anymore.,2026-02-22T19:00:00+00:00,2026-06-03T19:00:00+00:00
+R087,I play the guitar.,I've been practicing music for many years.,2025-09-04T17:00:00+00:00,2026-06-20T20:00:00+00:00
+R088,I feel overweight.,"I'm a little overweight, but my doctors say I'm healthy.",2025-09-03T18:00:00+00:00,2025-12-18T22:00:00+00:00
+R089,I speak French fluently.,My mother works at a bank.,2025-12-08T12:00:00+00:00,2026-03-01T15:00:00+00:00
+R090,My two dogs are my best friends.,I took in five more dogs. All seven are my best friends.,2026-02-11T20:00:00+00:00,2026-03-02T00:00:00+00:00
+R091,I love traveling.,I've been to every state except Alaska.,2025-05-23T09:00:00+00:00,2025-11-16T09:00:00+00:00
+R092,I have a membership at the botanical garden.,My membership lets me bring a guest on certain days.,2025-09-27T12:00:00+00:00,2026-03-25T18:00:00+00:00
+R093,I've been keeping my hair its natural brown color.,I dyed my hair copper and decided to keep it that way.,2025-03-06T19:00:00+00:00,2025-08-27T21:00:00+00:00
+R094,My parents adopted my brother before I started kindergarten.,My parents didn't adopt my brother until I was already in high school.,2025-04-20T17:00:00+00:00,2026-01-07T22:00:00+00:00
+R095,I live in Miami.,I reside in Miami.,2025-10-16T09:00:00+00:00,2026-03-10T15:00:00+00:00
+R096,I prefer phone cases without a flap over the screen.,I like cases that leave the front of my phone uncovered.,2025-05-10T12:00:00+00:00,2025-08-30T17:00:00+00:00
+R097,I enjoy fishing.,I love catching sea bass.,2025-05-25T10:00:00+00:00,2025-12-17T14:00:00+00:00
+R098,"I take my coffee black, without milk.",I always put milk in my coffee.,2025-01-21T20:00:00+00:00,2025-06-03T20:00:00+00:00
+R099,I ask for paper receipts.,I only get email receipts now.,2025-11-01T17:00:00+00:00,2025-11-16T18:00:00+00:00
+R100,I put a bookmark in my book rather than folding the page.,"I mark where I stopped reading with a bookmark, not a folded corner.",2025-07-30T17:00:00+00:00,2025-12-06T17:00:00+00:00
+R101,My wardrobe is entirely made up of band T-shirts.,All the clothes in my wardrobe are band tees.,2025-09-10T16:00:00+00:00,2025-09-28T21:00:00+00:00
+R102,My five siblings and I love animals.,My eleven siblings and I love animals.,2025-01-13T15:00:00+00:00,2025-08-17T20:00:00+00:00
+R103,"I have six siblings, and holidays are awkward because my parents are divorced.","I have thirteen siblings, and holidays are awkward because my parents are divorced.",2026-02-23T09:00:00+00:00,2026-12-13T09:00:00+00:00
+R104,I was born in 1990.,I was born in 1992.,2025-09-13T09:00:00+00:00,2026-07-03T12:00:00+00:00
+R105,I sell cars for a living.,I work in car sales.,2025-12-17T18:00:00+00:00,2026-09-23T19:00:00+00:00
+R106,I have a folding table in my kitchen.,I use a magnetic strip to hold the kitchen knives.,2025-04-01T09:00:00+00:00,2026-01-15T14:00:00+00:00
+R107,I buy bread from the bakery rather than the supermarket.,I prefer getting my bread at a bakery instead of a grocery store.,2025-08-20T08:00:00+00:00,2025-11-26T09:00:00+00:00
+R108,My only undergraduate degree is in physics.,My only undergraduate degree is in chemistry.,2025-04-18T11:00:00+00:00,2025-10-30T12:00:00+00:00
+R109,I like painting my nails.,I enjoy doing my nails.,2025-01-31T09:00:00+00:00,2025-06-04T13:00:00+00:00
+R110,"I'm a country girl with curly brown hair, blue eyes and a dog.",Country is my favorite kind of music.,2025-02-07T16:00:00+00:00,2025-08-23T17:00:00+00:00
+R111,My girlfriend ran off and married my best friend.,An ex-girlfriend of mine eloped with my best friend.,2025-02-02T14:00:00+00:00,2025-09-02T17:00:00+00:00
+R112,I sent the invitation to my birthday dinner in 2023 by email only.,I sent that 2023 birthday dinner invitation by regular mail only.,2025-03-05T18:00:00+00:00,2025-03-28T19:00:00+00:00
+R113,My twelve-year-old brother is four foot ten.,He's grown to five foot three.,2025-05-14T11:00:00+00:00,2025-08-27T13:00:00+00:00
+R114,"I don't have children, but I've got four tabby cats.",I became a father to four sons.,2026-02-23T19:00:00+00:00,2026-07-14T21:00:00+00:00
+R115,I'm happier sitting near the aisle at a concert.,My preferred concert seat is one close to the aisle.,2025-07-31T16:00:00+00:00,2026-04-05T16:00:00+00:00
+R116,I won the spelling bee in sixth grade.,I remember now that I was eliminated in the second round of that sixth-grade spelling bee.,2025-07-02T16:00:00+00:00,2026-02-22T19:00:00+00:00
+R117,I have one brother.,"My parents adopted another boy, so I have two brothers.",2026-01-20T12:00:00+00:00,2026-05-03T18:00:00+00:00
+R118,All my bridesmaids wore blue at my wedding.,I remember now that every bridesmaid wore green at my wedding.,2025-05-28T13:00:00+00:00,2025-08-04T19:00:00+00:00
+R119,I keep the good dishes for when guests come over.,The nicer dishes are reserved for company at my place.,2025-06-01T15:00:00+00:00,2025-06-18T16:00:00+00:00
+R120,I'm so glad summer is finally over.,I'm always happy when summer ends.,2025-09-07T19:00:00+00:00,2026-01-08T01:00:00+00:00
+R121,I'm taking an evening class in creative writing.,I quit my weekend job at the garden center before I signed up for the class.,2025-01-29T13:00:00+00:00,2025-10-22T15:00:00+00:00
+R122,I'd love to study abroad in Spain.,I'm going back to school.,2025-09-21T10:00:00+00:00,2026-01-06T15:00:00+00:00
+R123,I enjoy cycling.,I play the piano.,2025-05-14T09:00:00+00:00,2026-02-23T11:00:00+00:00
+R124,I work at Starbucks and love the atmosphere there.,I no longer work at Starbucks. I joined the Navy.,2025-02-06T09:00:00+00:00,2025-03-29T12:00:00+00:00
+R125,I'm a cashier at a gas station.,I quit my cashier job to become an actor.,2025-07-11T09:00:00+00:00,2026-04-21T14:00:00+00:00
+R126,I haven't done much since high school.,I haven't really done anything since high school.,2025-06-18T08:00:00+00:00,2025-12-01T08:00:00+00:00
+R127,I normally let the other person choose the movie.,"When we watch a movie together, I usually leave the choice to them.",2025-06-06T19:00:00+00:00,2025-08-06T20:00:00+00:00
+R128,"My car is a real beater, but I got it for free.",I've got a pretty beat-up car.,2025-12-02T20:00:00+00:00,2026-07-15T00:00:00+00:00
+R129,My apartment is completely carpeted.,Every room in my apartment has bare hardwood floors.,2025-09-05T09:00:00+00:00,2025-09-26T14:00:00+00:00
+R130,I get the plain version of yogurt and add fruit myself.,I buy unflavored yogurt and mix my own fruit into it.,2025-07-11T16:00:00+00:00,2025-10-11T22:00:00+00:00
+R131,I prefer meetings at 9 AM.,I switched my preferred meeting time to 11 AM.,2025-02-07T19:00:00+00:00,2025-04-22T01:00:00+00:00
+R132,I paint.,I do some painting.,2026-01-20T15:00:00+00:00,2026-10-13T15:00:00+00:00
+R133,I keep the volume low when I'm playing games at night.,At night I play video games with the sound turned down.,2025-05-20T09:00:00+00:00,2026-03-09T09:00:00+00:00
+R134,I'm the youngest of eight children.,It just occurred to me that I'm the youngest of eleven children.,2025-10-26T20:00:00+00:00,2026-04-04T21:00:00+00:00
+R135,I buy my jeans a little long and roll them up.,I get jeans with extra length so I can cuff the bottoms.,2025-09-06T20:00:00+00:00,2026-05-19T01:00:00+00:00
+R136,"I have a five-acre farm and ten alpacas, so I stay pretty busy.",I own animals that look like llamas.,2025-04-16T12:00:00+00:00,2025-05-23T16:00:00+00:00
+R137,My parents are pretty relaxed and give me a lot of freedom now.,My favorite movies are The Little Mermaid and Finding Nemo.,2025-05-13T18:00:00+00:00,2025-08-07T21:00:00+00:00
+R138,My first attempt at making jam was with strawberries.,"When I tried making jam for the very first time, I used blackberries.",2025-04-21T19:00:00+00:00,2025-08-27T19:00:00+00:00
+R139,I have always enjoyed coffee.,I now realize I have never liked coffee.,2025-11-04T14:00:00+00:00,2025-11-26T16:00:00+00:00
+R140,I use a timer when I make boiled eggs.,"Whenever I boil eggs, I time them.",2025-08-21T13:00:00+00:00,2025-11-24T17:00:00+00:00
+R141,I don't have any brothers or sisters.,I have six brothers.,2025-08-16T11:00:00+00:00,2026-02-12T15:00:00+00:00
+R142,I own a chihuahua.,I have a dog.,2025-02-20T10:00:00+00:00,2025-05-22T13:00:00+00:00
+R143,I play a string instrument.,I consider myself a good musician.,2025-09-29T09:00:00+00:00,2026-07-24T14:00:00+00:00
+R144,I have a dog.,I also have a cat.,2025-05-24T18:00:00+00:00,2026-03-03T22:00:00+00:00
+R145,I do a lot of writing with a pen.,I love writing stories while sitting in the grass in my backyard.,2025-12-10T09:00:00+00:00,2026-01-04T10:00:00+00:00
+R146,"My younger brother lives in the same apartment building as me, but we have separate apartments and share the laundry room in the basement.","My little brother and I live in different apartments in the same building, with a shared basement laundry room.",2025-11-21T10:00:00+00:00,2026-08-17T16:00:00+00:00
+R147,I don't have any siblings either.,I have three sisters and two brothers.,2025-07-14T16:00:00+00:00,2026-03-26T18:00:00+00:00
+R148,My favorite restaurant has outdoor seating.,The owner remembers what I usually order.,2025-07-12T20:00:00+00:00,2026-01-07T02:00:00+00:00
+R149,"I'm a vegetarian, but I feed meat to my cats. I love them.",Cats are my favorite pets.,2025-08-13T18:00:00+00:00,2026-02-10T21:00:00+00:00
+R150,I work in the children's section of a bookstore.,"My manager is organizing a reading event now, and she asked me to make a sign for the front window.",2026-02-12T08:00:00+00:00,2026-05-22T10:00:00+00:00
+R151,I prefer pears when they're still a bit firm.,I like my pears before they get completely soft.,2025-01-20T08:00:00+00:00,2025-06-03T10:00:00+00:00
+R152,"I have two dogs, but I'm so tall that we can't all fit on the couch.",I now realize I'm not tall at all.,2025-07-21T17:00:00+00:00,2026-03-06T22:00:00+00:00
+R153,I don't eat eggs in any form.,I eat scrambled eggs every morning.,2025-04-03T13:00:00+00:00,2025-12-27T16:00:00+00:00
+R154,I have the newspaper delivered.,I no longer get it delivered.,2025-03-24T13:00:00+00:00,2025-04-03T13:00:00+00:00
+R155,I own five pairs of the same pants and still can't decide what to wear.,I've got five pairs of identical pants.,2025-11-27T08:00:00+00:00,2026-05-20T14:00:00+00:00
+R156,I have a sister.,I speak German.,2025-02-28T14:00:00+00:00,2025-09-12T14:00:00+00:00
+R157,I'm not in a relationship.,I'd like to get married again.,2025-07-16T20:00:00+00:00,2025-10-05T20:00:00+00:00
+R158,I spent every night of the 2020 camping trip in a tent.,I slept in a cabin every night of the 2020 camping trip.,2025-02-20T18:00:00+00:00,2025-11-14T23:00:00+00:00
+R159,I signed up to help with the neighborhood swap meet.,I've offered to bring a folding table from home.,2025-07-17T10:00:00+00:00,2025-12-25T15:00:00+00:00
+R160,I keep my spare change in an old mug.,I emptied the mug and started using a coin jar instead.,2025-09-17T08:00:00+00:00,2026-06-15T14:00:00+00:00
+R161,I spend time reading books.,Reading books is something I spend time on.,2025-05-24T08:00:00+00:00,2025-07-14T09:00:00+00:00
+R162,I have two siblings.,I should mention now that I have nine siblings.,2026-02-01T20:00:00+00:00,2026-04-26T00:00:00+00:00
+R163,I'm looking for a second job.,I'm looking for a job.,2025-01-21T17:00:00+00:00,2025-03-18T19:00:00+00:00
+R164,I always remove my watch before washing dishes.,My watch comes off whenever I do the dishes.,2026-01-12T10:00:00+00:00,2026-04-24T12:00:00+00:00
+R165,I like Italian food.,I collect stamps.,2025-04-05T10:00:00+00:00,2025-12-09T15:00:00+00:00
+R166,"I enjoy walking in the park with my family, including my six sisters.",I enjoy going for walks in the park with my seven sisters.,2025-05-24T12:00:00+00:00,2025-11-17T18:00:00+00:00
+R167,"I have two brothers, both older than me. When we were growing up, I was the youngest boy in the house.",Both of my brothers are older than I am.,2025-12-02T15:00:00+00:00,2026-06-07T17:00:00+00:00
+R168,I have two brothers.,I can confirm today that I have nine brothers.,2025-02-07T14:00:00+00:00,2025-11-24T19:00:00+00:00
+R169,"I've got two dogs, a pit bull and an Old English bulldog.","I took in four more dogs, bringing the pack to six, including my pit bull and Old English bulldog.",2025-10-29T19:00:00+00:00,2026-01-14T01:00:00+00:00
+R170,I can't read sheet music at all.,I can read sheet music fluently.,2025-11-09T10:00:00+00:00,2025-11-26T16:00:00+00:00
+R171,The landlord collects our rent by check.,We pay our rent by bank transfer now instead of by check.,2025-10-01T11:00:00+00:00,2026-04-22T12:00:00+00:00
+R172,I'm a radio DJ.,I gave up radio and now answer phones at a doctor’s office.,2025-02-14T18:00:00+00:00,2025-08-05T20:00:00+00:00
+R173,I always test a marker on scrap paper before using it.,"Before I use a marker, I try it on a spare piece of paper.",2025-11-05T19:00:00+00:00,2026-04-28T01:00:00+00:00
+R174,I have a cookbook written by a local chef.,My neighbor lent me a baking book from the same author.,2026-01-21T16:00:00+00:00,2026-08-09T21:00:00+00:00
+R175,I don't have any siblings.,I have four brothers or sisters.,2025-04-04T20:00:00+00:00,2025-09-14T00:00:00+00:00
+R176,I send handwritten thank-you cards after receiving gifts.,"When someone gives me a present, I thank them with a card I write by hand.",2025-05-09T12:00:00+00:00,2026-02-16T16:00:00+00:00
+R177,I keep the sugar in a glass container on the counter.,I moved the sugar into a sealed tin in the pantry because of the ants.,2025-04-20T14:00:00+00:00,2026-01-03T17:00:00+00:00
+R178,My favorite hiking trail goes past a waterfall.,There's a picnic area near the trail entrance.,2025-09-15T08:00:00+00:00,2025-10-24T10:00:00+00:00
+R179,I'm a parent of two young children.,I've got two kids.,2025-08-24T09:00:00+00:00,2025-11-14T13:00:00+00:00
+R180,I use a whiteboard for my weekly chores.,I keep the markers in a little basket under it.,2025-03-21T18:00:00+00:00,2025-12-02T21:00:00+00:00
+R181,"I'm from the US, and I haven't been to Canada.",I've never visited Canada.,2026-02-03T12:00:00+00:00,2026-11-18T12:00:00+00:00
+R182,I like eating the skin of an apple.,I like green apples.,2025-12-10T13:00:00+00:00,2026-06-09T16:00:00+00:00
+R183,I can't follow a conversation when several people talk at once.,I lose track of what's being said if too many people speak at the same time.,2025-04-03T10:00:00+00:00,2025-05-10T13:00:00+00:00
+R184,I'm a college librarian.,I no longer work at the college library. I’m an electrician.,2025-06-05T13:00:00+00:00,2026-03-21T17:00:00+00:00
+R185,The main light in my living room has a warm yellow bulb.,I installed a daylight bulb in the main living room light.,2025-07-22T12:00:00+00:00,2026-04-07T12:00:00+00:00
+R186,I'm always late to class.,I have trouble arriving on time.,2025-10-10T17:00:00+00:00,2025-12-05T22:00:00+00:00
+R187,My daughter is 4 feet 9 inches tall.,She's grown to five feet.,2025-10-21T17:00:00+00:00,2026-03-25T22:00:00+00:00
+R188,I love working out.,I enjoy learning new things as well as exercising.,2025-11-25T17:00:00+00:00,2026-02-01T22:00:00+00:00
+R189,All four of my sisters are older than me.,All eleven of my sisters are older than me.,2025-10-03T16:00:00+00:00,2025-11-28T21:00:00+00:00
+R190,I have six brothers.,I have eight brothers.,2025-06-05T12:00:00+00:00,2025-10-25T15:00:00+00:00
+R191,I'm five foot four.,I've grown to five foot seven.,2025-07-04T15:00:00+00:00,2025-12-02T18:00:00+00:00
+R192,I have two pets and children.,"We got another pet, bringing the household total to three.",2025-11-26T12:00:00+00:00,2026-01-03T18:00:00+00:00
+R193,I work at a motel.,I no longer work at the motel; I have a job at the local university.,2025-09-23T14:00:00+00:00,2026-01-08T15:00:00+00:00
+R194,My mother was the first person I told when I got my current job.,"As soon as I got the offer for my current job, the first person I told was my best friend.",2025-09-11T16:00:00+00:00,2026-03-25T22:00:00+00:00
+R195,I'm an older guy.,"My name is William, but everyone calls me Bill.",2025-06-26T11:00:00+00:00,2025-10-30T12:00:00+00:00
+R196,I normally get the large bags of rice from the warehouse store.,I've switched to buying smaller bags at the corner shop since I moved.,2025-09-27T12:00:00+00:00,2025-11-07T16:00:00+00:00
+R197,Our family group chat is on WhatsApp.,Everyone moved the family chat to Signal in August.,2026-01-21T11:00:00+00:00,2026-11-14T11:00:00+00:00
+R198,"I have the same problems, but it's because I'm so tall.",I'm too short to reach the top shelf.,2026-01-07T17:00:00+00:00,2026-02-20T18:00:00+00:00
+R199,I had my first driving lesson in a manual car.,"When I took my very first driving lesson, I was in an automatic.",2026-01-04T11:00:00+00:00,2026-03-01T16:00:00+00:00
+R200,"It's been a year, and I still haven't made many friends.",I'm French and moved to the US last year.,2025-01-11T11:00:00+00:00,2025-08-26T16:00:00+00:00

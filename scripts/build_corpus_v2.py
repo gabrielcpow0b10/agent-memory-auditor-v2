@@ -355,7 +355,8 @@ def write(pairs, inputs, rng):
     heldout = [p for p in corpus if p["split"] == "heldout"]
     rng.shuffle(heldout)
     for i, p in enumerate(heldout, start=1):
-        p["review_id"] = f"V{i:03d}"
+        p["review_id"] = f"R{i:03d}"
+        p["temporal_cue"] = "yes" if TEMPORAL.search(p["new_memory"]) else "no"
     write_csv(
         OUT / "heldout_inputs_v2.csv",
         heldout,
@@ -364,7 +365,7 @@ def write(pairs, inputs, rng):
     write_csv(
         OUT / "heldout_gold_v2.csv",
         heldout,
-        ["review_id", "label", "marker_type", "source"],
+        ["review_id", "label", "marker_type", "source", "temporal_cue"],
     )
     write_csv(OUT / "heldout_mapping_v2.csv", heldout, ["review_id", "pair_id"])
 

@@ -39,3 +39,4 @@ checkpoints/
 .DS_Store
 .vscode/
 datasets/corpus/dnli_candidates_v2.csv
+datasets/corpus/dnli_extra_*_v2.csv
