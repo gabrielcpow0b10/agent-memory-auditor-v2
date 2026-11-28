@@ -1,0 +1,269 @@
+{
+  "research_question": "RQ2",
+  "total_pairs": 200,
+  "label_order": [
+    "consistent",
+    "new",
+    "updated",
+    "contradictory"
+  ],
+  "policies": {
+    "D_combined": {
+      "correct": 150,
+      "total": 200,
+      "accuracy": 0.75,
+      "macro_f1": 0.7156982018613897,
+      "classification_report": {
+        "consistent": {
+          "precision": 1.0,
+          "recall": 0.86,
+          "f1-score": 0.9247311827956989,
+          "support": 50.0
+        },
+        "new": {
+          "precision": 0.6533333333333333,
+          "recall": 0.98,
+          "f1-score": 0.784,
+          "support": 50.0
+        },
+        "updated": {
+          "precision": 0.9230769230769231,
+          "recall": 0.24,
+          "f1-score": 0.38095238095238093,
+          "support": 50.0
+        },
+        "contradictory": {
+          "precision": 0.6666666666666666,
+          "recall": 0.92,
+          "f1-score": 0.773109243697479,
+          "support": 50.0
+        },
+        "accuracy": 0.75,
+        "macro avg": {
+          "precision": 0.8107692307692308,
+          "recall": 0.75,
+          "f1-score": 0.7156982018613897,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.8107692307692307,
+          "recall": 0.75,
+          "f1-score": 0.7156982018613897,
+          "support": 200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          43,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          49,
+          0,
+          1
+        ],
+        [
+          0,
+          16,
+          12,
+          22
+        ],
+        [
+          0,
+          3,
+          1,
+          46
+        ]
+      ],
+      "macro_f1_ci95": {
+        "samples": 5000,
+        "seed": 4304,
+        "method": "stratified_percentile_bootstrap",
+        "confidence_level": 0.95,
+        "lower": 0.659896922074946,
+        "upper": 0.7695096913284478
+      }
+    },
+    "most_recent_wins": {
+      "correct": 126,
+      "total": 200,
+      "accuracy": 0.63,
+      "macro_f1": 0.5559706744868035,
+      "classification_report": {
+        "consistent": {
+          "precision": 1.0,
+          "recall": 0.86,
+          "f1-score": 0.9247311827956989,
+          "support": 50.0
+        },
+        "new": {
+          "precision": 0.6533333333333333,
+          "recall": 0.98,
+          "f1-score": 0.784,
+          "support": 50.0
+        },
+        "updated": {
+          "precision": 0.4146341463414634,
+          "recall": 0.68,
+          "f1-score": 0.5151515151515151,
+          "support": 50.0
+        },
+        "contradictory": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 50.0
+        },
+        "accuracy": 0.63,
+        "macro avg": {
+          "precision": 0.5169918699186992,
+          "recall": 0.63,
+          "f1-score": 0.5559706744868035,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.5169918699186992,
+          "recall": 0.63,
+          "f1-score": 0.5559706744868035,
+          "support": 200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          43,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          49,
+          1,
+          0
+        ],
+        [
+          0,
+          16,
+          34,
+          0
+        ],
+        [
+          0,
+          3,
+          47,
+          0
+        ]
+      ],
+      "macro_f1_ci95": {
+        "samples": 5000,
+        "seed": 4304,
+        "method": "stratified_percentile_bootstrap",
+        "confidence_level": 0.95,
+        "lower": 0.5181893373002944,
+        "upper": 0.5905354514280603
+      }
+    },
+    "never_update": {
+      "correct": 139,
+      "total": 200,
+      "accuracy": 0.695,
+      "macro_f1": 0.6052130987292277,
+      "classification_report": {
+        "consistent": {
+          "precision": 1.0,
+          "recall": 0.86,
+          "f1-score": 0.9247311827956989,
+          "support": 50.0
+        },
+        "new": {
+          "precision": 0.6533333333333333,
+          "recall": 0.98,
+          "f1-score": 0.784,
+          "support": 50.0
+        },
+        "updated": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 50.0
+        },
+        "contradictory": {
+          "precision": 0.573170731707317,
+          "recall": 0.94,
+          "f1-score": 0.7121212121212122,
+          "support": 50.0
+        },
+        "accuracy": 0.695,
+        "macro avg": {
+          "precision": 0.5566260162601626,
+          "recall": 0.695,
+          "f1-score": 0.6052130987292277,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.5566260162601625,
+          "recall": 0.695,
+          "f1-score": 0.6052130987292278,
+          "support": 200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          43,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          49,
+          0,
+          1
+        ],
+        [
+          0,
+          16,
+          0,
+          34
+        ],
+        [
+          0,
+          3,
+          0,
+          47
+        ]
+      ],
+      "macro_f1_ci95": {
+        "samples": 5000,
+        "seed": 4304,
+        "method": "stratified_percentile_bootstrap",
+        "confidence_level": 0.95,
+        "lower": 0.5770904647304794,
+        "upper": 0.6300093818595975
+      }
+    }
+  },
+  "mcnemar": {
+    "most_recent_wins": {
+      "pipeline_only_correct": 46,
+      "baseline_only_correct": 22,
+      "p_value": 0.004903382516355935,
+      "significant_at_0_05": true
+    },
+    "never_update": {
+      "pipeline_only_correct": 12,
+      "baseline_only_correct": 1,
+      "p_value": 0.00341796875,
+      "significant_at_0_05": true
+    }
+  },
+  "prediction_sha256": "c0db1103d0302283b1d3a060cf1247458418a47770520e64446ca94118e80983",
+  "gold_sha256": "eb18a6d871fd07093805a7058edd97ee302136648554177d3dc948a07bcc2a30",
+  "frozen_policy_modified": false,
+  "new_inference_executed": false,
+  "baseline_definition": "shared_retrieval_and_nli_conflicts",
+  "analysis_type": "planned_comparison_after_primary_evaluation"
+}
