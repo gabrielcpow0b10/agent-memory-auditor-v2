@@ -153,6 +153,42 @@ adjudication decisions are in
 [`datasets/review`](datasets/review). The answer key was
 committed before the review started.
 
+### Resolving Ambiguous Examples
+
+**Criterion.** Each of the 22 disagreements was decided
+with the label definitions and the fixed decision order
+of the [annotation guide](docs/annotation_guide.md).
+Every decision has a written reason in
+[`blind_review_adjudication_v2.csv`](datasets/review/blind_review_adjudication_v2.csv),
+for example *"Paraphrase of the same fact (guide:
+consistent)"*.
+
+**Outcome.** 21 pairs kept their original label because
+the guide resolved them. One pair (`R055`, "I consider
+myself very smart." → "I get straight A's.") still
+allowed two readings, so it was replaced by a new
+Dialogue NLI pair, as the Stage 2 plan specified.
+
+**No test-set bias.** All labels were final before any
+model produced a prediction on the v2 corpus:
+
+| Step | Commit |
+|---|---|
+| Blind re-annotation completed | `3f0e68d` |
+| 22 disagreements adjudicated, 1 pair replaced | `3be67ed` |
+| Development / held-out split built | `c74d658` |
+| NLP policy frozen on development | `0b63d6b` |
+| LLM judge frozen on development | `e0b4096` |
+| First held-out inference | `2fc7554` |
+
+No held-out label was changed after any model output
+was seen.
+
+**Independence.** The re-annotation and the
+adjudication were both done by the researcher, so κ
+measures consistency, not independent agreement. An
+independent second annotator remains future work.
+
 ### Frozen Before Evaluation
 
 | Decision | Basis | File |
@@ -162,6 +198,19 @@ committed before the review started.
 
 Both freezes were committed before any held-out
 inference. The held-out set was used once.
+
+### Model Versions
+
+| Component | Model | Exact version |
+|---|---|---|
+| Retrieval | `sentence-transformers/all-MiniLM-L6-v2` | revision `1110a243fdf4706b3f48f1d95db1a4f5529b4d41` |
+| NLI | `cross-encoder/nli-deberta-v3-base` | revision `6c749ce3425cd33b46d187e45b92bbf96ee12ec7` |
+| Local LLM judge | `qwen3:8b-q4_K_M` (Ollama 0.40.16) | digest `500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41` |
+
+Library versions: Python 3.12.16, sentence-transformers
+5.7.0, transformers 5.24.1, torch 2.15.0. The
+records are in [model revisions](docs/model_revisions_v2.json)
+and the [RQ3 freeze](docs/rq3_freeze_v2.json).
 
 ### Dialogue NLI Retrieval Benchmark
 
@@ -290,6 +339,19 @@ The macro-F1 interval excludes zero, but the McNemar
 result is close to the 0.05 threshold, so the advantage
 of the local LLM on this corpus should be read as
 moderate.
+
+## Key Findings
+
+- An interpretable NLP pipeline audits memory pairs at
+  0.716 macro-F1 in 43.5 ms per pair.
+- It beats both simple temporal rules (RQ2), but its
+  change rules detect only 14 of 50 updates.
+- Semantic retrieval needs 91% fewer NLI comparisons
+  than exhaustive retrieval, at 60% conflict recall
+  (RQ1).
+- Qwen3 8B reaches 0.841 macro-F1 but is about 23 times
+  slower and labels 16 contradictions as updates; its
+  advantage comes from the hand-written pairs (RQ3).
 
 ## Technology Stack
 
@@ -489,7 +551,9 @@ Research milestone:
 ## Known Limitations
 
 - Small corpus with synthetic and adapted memories.
-- One annotator; agreement is intra-annotator.
+- One annotator; re-annotation and adjudication were
+  both done by the researcher, so agreement is
+  intra-annotator.
 - Lexical cue words remain unevenly distributed across
   labels (reported by the corpus validator).
 - Qwen3 performs much better on hand-written pairs
